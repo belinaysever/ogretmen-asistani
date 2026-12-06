@@ -1,0 +1,5812 @@
+[
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "83"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "88"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "81"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "82"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "79"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "73"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Deney sırasında güvenlik kurallarına uydu."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "91"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "83"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "80"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "76"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-001",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Grup çalışmasında arkadaşlarına yardım etti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "59"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "51"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "64"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "52"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "52"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "66"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-002",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "87"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "87"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "86"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "91"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "80"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "91"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "87"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "90"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "80"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "87"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "89"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "84"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "82"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-003",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "82"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "77"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "88"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "78"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "82"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "82"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "82"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "83"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "90"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "90"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "85"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "82"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-004",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Sözlü anlatımı gelişti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "73"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "79"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "84"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "86"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "90"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "91"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "84"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "87"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "81"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "81"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "83"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "86"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-005",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Deney sırasında güvenlik kurallarına uydu."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "46"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "44"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "46"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "38"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "36"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "44"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "35"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "40"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "45"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "38"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "42"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "46"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "38"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "33"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "40"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-006",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Grup çalışmasında arkadaşlarına yardım etti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "74"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "68"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "70"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "73"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Grup çalışmasında arkadaşlarına yardım etti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "68"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "70"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "68"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "71"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-007",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Grup çalışmasında arkadaşlarına yardım etti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "54"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "46"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "47"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "44"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "46"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "52"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "46"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "48"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "48"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-008",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Grup çalışmasında arkadaşlarına yardım etti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "66"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "73"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "70"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "68"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-009",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "77"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "71"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "78"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "68"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "70"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-010",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "79"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "76"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "79"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "77"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "73"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "73"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "76"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Ödev açıklamalarını okumakta zorlanıyor, tekrar soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "80"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "71"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "73"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "79"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-011",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "71"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "76"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "73"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "71"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "66"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "70"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "73"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "80"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-012",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Ödev açıklamalarını okumakta zorlanıyor, tekrar soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "76"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "83"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "79"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "79"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "88"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "88"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "74"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "80"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "81"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "73"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "79"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "85"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "88"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-013",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Sözlü anlatımı gelişti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-014",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "71"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "76"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "84"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "84"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "70"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "77"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "80"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "77"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "82"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-015",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "68"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "68"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "59"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Ödev açıklamalarını okumakta zorlanıyor, tekrar soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-016",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "59"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Ödev açıklamalarını okumakta zorlanıyor, tekrar soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "64"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "66"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-017",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "85"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "74"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "82"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "85"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "85"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "81"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "85"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "84"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "74"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "86"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "77"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-018",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "41"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "51"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "39"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "39"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "47"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "44"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "48"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "47"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Ödev açıklamalarını okumakta zorlanıyor, tekrar soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "45"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "40"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "46"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "40"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "51"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "42"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-019",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "64"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "68"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "76"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "70"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "66"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-020",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Ödev açıklamalarını okumakta zorlanıyor, tekrar soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "71"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "66"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "70"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "71"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "66"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-021",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Ödev açıklamalarını okumakta zorlanıyor, tekrar soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "51"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "55"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "47"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "54"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "54"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Sözlü anlatımı gelişti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "55"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "55"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "46"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "45"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-022",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "75"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "70"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "59"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "59"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Sözlü anlatımı gelişti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-023",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "55"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "49"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "54"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "48"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Sözlü anlatımı gelişti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "50"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "55"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "43"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-024",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Ödev açıklamalarını okumakta zorlanıyor, tekrar soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "49"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "54"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "51"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "51"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "47"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "55"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "47"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "52"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "46"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "49"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "52"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "54"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "49"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "55"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-025",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Deney sırasında güvenlik kurallarına uydu."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "52"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "57"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "45"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "42"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "41"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "39"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "45"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Deney sırasında güvenlik kurallarına uydu."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "51"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "48"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "41"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "47"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "37"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "38"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-026",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "48"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "40"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "38"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "41"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "44"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "33"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "40"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "30"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Deney sırasında güvenlik kurallarına uydu."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "47"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "40"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "37"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "43"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "32"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-027",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "52"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "52"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Derse katılımı yüksek, sorular soruyor."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "55"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "55"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "53"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-028",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Sözlü anlatımı gelişti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "66"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Grup çalışmasında arkadaşlarına yardım etti."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "59"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "61"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "60"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "63"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "56"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "62"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-029",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "58"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-09-15",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "71"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-09-22",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "69"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-09-29",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "71"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-06",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "74"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-13",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-27",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "74"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "not",
+    "deger": "79"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-11-03",
+    "ders": "Fen Bilimleri",
+    "tur": "teslim",
+    "deger": "gec"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-20",
+    "ders": "Fen Bilimleri",
+    "tur": "gozlem",
+    "deger": "Deney sırasında güvenlik kurallarına uydu."
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "65"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-09-15",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-09-22",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "64"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-09-29",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-06",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-13",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "72"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "67"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-27",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "not",
+    "deger": "82"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-11-03",
+    "ders": "Matematik",
+    "tur": "teslim",
+    "deger": "zamaninda"
+  },
+  {
+    "ogrenci_takma_kimligi": "OGR-030",
+    "tarih": "2026-10-20",
+    "ders": "Matematik",
+    "tur": "gozlem",
+    "deger": "Sözlü anlatımı gelişti."
+  }
+]

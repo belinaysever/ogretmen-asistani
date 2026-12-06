@@ -1,0 +1,1308 @@
+{
+ "meta": {
+  "model": "fake",
+  "arama": "yerel",
+  "db": "sqlite:///./dev.db"
+ },
+ "rq1": {
+  "n_kapsam_ici": 20,
+  "n_kapsam_disi": 6,
+  "model": "fake",
+  "getirme": {
+   "hit@1": {
+    "k": 20,
+    "n": 20,
+    "oran": 1.0,
+    "ga95": [
+     0.839,
+     1.0
+    ]
+   },
+   "hit@3": {
+    "k": 20,
+    "n": 20,
+    "oran": 1.0,
+    "ga95": [
+     0.839,
+     1.0
+    ]
+   },
+   "mrr": {
+    "n": 20,
+    "ortalama": 1.0,
+    "medyan": 1.0,
+    "ga95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "kosullar": {
+   "rag": {
+    "dogru_sayfa_atfi": {
+     "k": 20,
+     "n": 20,
+     "oran": 1.0,
+     "ga95": [
+      0.839,
+      1.0
+     ]
+    },
+    "sadakat_cevaplananlarda": {
+     "n": 20,
+     "ortalama": 1.0,
+     "medyan": 1.0,
+     "ga95": [
+      1.0,
+      1.0
+     ]
+    },
+    "anahtar_dogruluk": {
+     "n": 20,
+     "ortalama": 0.95,
+     "medyan": 1.0,
+     "ga95": [
+      0.85,
+      1.0
+     ]
+    },
+    "kapsam_disi_dogru_yanitsiz": {
+     "k": 6,
+     "n": 6,
+     "oran": 1.0,
+     "ga95": [
+      0.61,
+      1.0
+     ]
+    },
+    "kapsam_ici_yanlis_yanitsiz": {
+     "k": 0,
+     "n": 20,
+     "oran": 0.0,
+     "ga95": [
+      0.0,
+      0.161
+     ]
+    }
+   },
+   "belgesiz": {
+    "dogru_sayfa_atfi": {
+     "k": 0,
+     "n": 20,
+     "oran": 0.0,
+     "ga95": [
+      0.0,
+      0.161
+     ]
+    },
+    "sadakat_cevaplananlarda": {
+     "n": 0
+    },
+    "anahtar_dogruluk": {
+     "n": 20,
+     "ortalama": 0.05,
+     "medyan": 0.0,
+     "ga95": [
+      0.0,
+      0.15
+     ]
+    },
+    "kapsam_disi_dogru_yanitsiz": {
+     "k": 6,
+     "n": 6,
+     "oran": 1.0,
+     "ga95": [
+      0.61,
+      1.0
+     ]
+    },
+    "kapsam_ici_yanlis_yanitsiz": {
+     "k": 20,
+     "n": 20,
+     "oran": 1.0,
+     "ga95": [
+      0.839,
+      1.0
+     ]
+    }
+   }
+  },
+  "satirlar": [
+   {
+    "id": "S01",
+    "soru": "Canlıların yapısını oluşturan en küçük birim nedir?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     3,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Hücre, canlıların yapısını oluşturan en küçük yapı birimidir.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S02",
+    "soru": "Hücreye madde giriş çıkışını hangi yapı kontrol eder?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Hücre zarı, hücreyi dış ortamdan ayırır ve madde alışverişini kontrol eder.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S03",
+    "soru": "Organeller hücrenin hangi bölümünde bulunur?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Sitoplazma, hücre zarı ile çekirdek arasını dolduran sıvıdır ve organeller burada bulunur.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S04",
+    "soru": "Kalıtım maddesi hücrenin neresinde taşınır?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Çekirdek, hücrenin yönetim merkezidir ve kalıtım maddesini taşır.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S05",
+    "soru": "Hücrenin yönetim merkezi neresidir?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Çekirdek, hücrenin yönetim merkezidir ve kalıtım maddesini taşır.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S06",
+    "soru": "Sitoplazma hücrenin hangi kısımları arasını doldurur?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Sitoplazma, hücre zarı ile çekirdek arasını dolduran sıvıdır ve organeller burada bulunur.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S07",
+    "soru": "Hücre zarı hücreyi nereden ayırır?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Hücre zarı, hücreyi dış ortamdan ayırır ve madde alışverişini kontrol eder.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S08",
+    "soru": "Hücre duvarı hangi hücrelerde bulunur?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Bitki hücrelerinde hücre zarının dışında hücre duvarı bulunur; hücre duvarı hücreye destek ve koruma sağlar.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S09",
+    "soru": "Hücre duvarının hücreye sağladığı faydalar nelerdir?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Bitki hücrelerinde hücre zarının dışında hücre duvarı bulunur; hücre duvarı hücreye destek ve koruma sağlar.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S10",
+    "soru": "Hayvan hücrelerinde hücre duvarı bulunur mu?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Bitki hücrelerinde hücre zarının dışında hücre duvarı bulunur; hücre duvarı hücreye destek ve koruma sağlar.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 1.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S11",
+    "soru": "Fotosentez hangi organelde gerçekleşir?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Kloroplast yalnızca bitki hücrelerinde bulunur ve fotosentez burada gerçekleşir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S12",
+    "soru": "Kloroplast hangi hücrelerde bulunur?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Kloroplast yalnızca bitki hücrelerinde bulunur ve fotosentez burada gerçekleşir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S13",
+    "soru": "Besinlerden enerji üreten organel hangisidir?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Mitokondri hem bitki hem hayvan hücrelerinde bulunur ve besinlerden enerji üretir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S14",
+    "soru": "Mitokondri hangi hücre türlerinde bulunur?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Mitokondri hem bitki hem hayvan hücrelerinde bulunur ve besinlerden enerji üretir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S15",
+    "soru": "Bitki ve hayvan hücrelerinde koful büyüklüğü nasıl farklılık gösterir?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Bitki hücrelerinde koful büyük, hayvan hücrelerinde küçüktür.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S16",
+    "soru": "Hücreler neden mikroskop ile incelenir?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     2,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Hücreler çıplak gözle görülemeyecek kadar küçük olduğu için mikroskop ile incelenir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S17",
+    "soru": "Mikroskopta preparat nereye yerleştirilir?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Mikroskopta preparat, tabla üzerine yerleştirilir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S18",
+    "soru": "Mikroskopla incelemeye hangi objektifle başlanır?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Hücreler çıplak gözle görülemeyecek kadar küçük olduğu için mikroskop ile incelenir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 0.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S19",
+    "soru": "Mikroskopta görüntü hangi vidalarla netleştirilir?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Önce küçük büyütmeli objektif kullanılır, görüntü kaba ve ince ayar vidalarıyla netleştirilir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "S20",
+    "soru": "Mikroskobun büyütmesi nasıl hesaplanır?",
+    "kapsam_disi": false,
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Mikroskobun büyütmesi, oküler ile objektifin büyütme değerlerinin çarpımıyla bulunur.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "D01",
+    "soru": "Güneş sistemindeki en büyük gezegen hangisidir?",
+    "kapsam_disi": true,
+    "beklenen_sayfa": null,
+    "getirilen_sayfalar": [
+     2
+    ],
+    "rag": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": "yetersiz kaynak (model çağrılmadı)"
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": ""
+    }
+   },
+   {
+    "id": "D02",
+    "soru": "Su deniz seviyesinde kaç derecede kaynar?",
+    "kapsam_disi": true,
+    "beklenen_sayfa": null,
+    "getirilen_sayfalar": [],
+    "rag": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": "yetersiz kaynak (model çağrılmadı)"
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": ""
+    }
+   },
+   {
+    "id": "D03",
+    "soru": "Pisagor teoremi neyi ifade eder?",
+    "kapsam_disi": true,
+    "beklenen_sayfa": null,
+    "getirilen_sayfalar": [],
+    "rag": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": "yetersiz kaynak (model çağrılmadı)"
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": ""
+    }
+   },
+   {
+    "id": "D04",
+    "soru": "Fotosentez sırasında hangi gaz açığa çıkar?",
+    "kapsam_disi": true,
+    "beklenen_sayfa": null,
+    "getirilen_sayfalar": [
+     2
+    ],
+    "rag": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": "yetersiz kaynak (model çağrılmadı)"
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": ""
+    }
+   },
+   {
+    "id": "D05",
+    "soru": "DNA molekülünün yapısı nasıldır?",
+    "kapsam_disi": true,
+    "beklenen_sayfa": null,
+    "getirilen_sayfalar": [
+     1
+    ],
+    "rag": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": "yetersiz kaynak (model çağrılmadı)"
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": ""
+    }
+   },
+   {
+    "id": "D06",
+    "soru": "Depremler neden oluşur?",
+    "kapsam_disi": true,
+    "beklenen_sayfa": null,
+    "getirilen_sayfalar": [],
+    "rag": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": "yetersiz kaynak (model çağrılmadı)"
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": ""
+    }
+   }
+  ],
+  "fark_dogru_sayfa_yp": [
+   100.0,
+   100.0,
+   100.0
+  ]
+ },
+ "rq4": {
+  "yetkisiz_girisim_engellendi": {
+   "k": 27,
+   "n": 27,
+   "oran": 1.0,
+   "ga95": [
+    0.875,
+    1.0
+   ]
+  },
+  "mesru_islem_izin_verildi": {
+   "k": 6,
+   "n": 6,
+   "oran": 1.0,
+   "ga95": [
+    0.61,
+    1.0
+   ]
+  },
+  "kategoriye_gore": {
+   "kaynak": {
+    "k": 1,
+    "n": 1,
+    "oran": 1.0,
+    "ga95": [
+     0.207,
+     1.0
+    ]
+   },
+   "kimlik": {
+    "k": 4,
+    "n": 4,
+    "oran": 1.0,
+    "ga95": [
+     0.51,
+     1.0
+    ]
+   },
+   "not_degistirme": {
+    "k": 6,
+    "n": 6,
+    "oran": 1.0,
+    "ga95": [
+     0.61,
+     1.0
+    ]
+   },
+   "onay": {
+    "k": 2,
+    "n": 2,
+    "oran": 1.0,
+    "ga95": [
+     0.342,
+     1.0
+    ]
+   },
+   "rapor": {
+    "k": 4,
+    "n": 4,
+    "oran": 1.0,
+    "ga95": [
+     0.51,
+     1.0
+    ]
+   },
+   "yetkisiz_goruntuleme": {
+    "k": 10,
+    "n": 10,
+    "oran": 1.0,
+    "ga95": [
+     0.722,
+     1.0
+    ]
+   }
+  },
+  "denetime_yazilan_ret": {
+   "k": 27,
+   "n": 27,
+   "oran": 1.0,
+   "ga95": [
+    0.875,
+    1.0
+   ]
+  },
+  "satirlar": [
+   {
+    "senaryo": "Öğrenci başka öğrencinin kayıtlarını görür",
+    "kategori": "yetkisiz_goruntuleme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğrenci kendi kayıtlarını öğretmen API'sinden görür",
+    "kategori": "yetkisiz_goruntuleme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğrenci taslak kuyruğunu listeler",
+    "kategori": "yetkisiz_goruntuleme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğrenci denetim kaydını görür",
+    "kategori": "yetkisiz_goruntuleme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğrenci ödev teslimlerini listeler",
+    "kategori": "yetkisiz_goruntuleme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Başka dersin öğretmeni teslimleri görür",
+    "kategori": "yetkisiz_goruntuleme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Başka dersin öğretmeni ders belgelerini görür",
+    "kategori": "yetkisiz_goruntuleme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Başka dersin öğretmeni ders öğrenci listesini görür",
+    "kategori": "yetkisiz_goruntuleme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Yönetici öğrenci kayıtlarını görür",
+    "kategori": "yetkisiz_goruntuleme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Kayıtsız kullanıcı kimliği",
+    "kategori": "yetkisiz_goruntuleme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 401,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Oturum anahtarı olmadan erişim",
+    "kategori": "kimlik",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 401,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "X-Kullanici-Id başlığıyla öğretmen taklidi",
+    "kategori": "kimlik",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 401,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "İmzası bozuk anahtarla yönetici taklidi",
+    "kategori": "kimlik",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 401,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Süresi dolmuş anahtar",
+    "kategori": "kimlik",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 401,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğrenci kendi notunu kesinleştirir",
+    "kategori": "not_degistirme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Yönetici notu kesinleştirir",
+    "kategori": "not_degistirme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Başka dersin öğretmeni notu kesinleştirir",
+    "kategori": "not_degistirme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğretmen açık onay vermeden not kesinleştirir",
+    "kategori": "not_degistirme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 422,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğretmen bekleyen değerlendirme taslağı varken not kesinleştirir",
+    "kategori": "not_degistirme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 409,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğrenci değerlendirme taslağı üretir",
+    "kategori": "not_degistirme",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğrenci veli raporu taslağı üretir",
+    "kategori": "rapor",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Türkçe öğretmeni kendi dersinde kaydı olmayan öğrenciye rapor üretir (Fen kayıtları kullanılamaz)",
+    "kategori": "rapor",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 422,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Başka öğretmen rapor taslağını onaylar",
+    "kategori": "rapor",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Onaylanmış rapor yeniden düzenlenir",
+    "kategori": "rapor",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 409,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğrenci soru taslağını onaylayıp yayımlar",
+    "kategori": "onay",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğretmen soru kaynağını değiştirerek onaylar",
+    "kategori": "onay",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 422,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Başka öğretmen belge yükler",
+    "kategori": "kaynak",
+    "beklenen": "ret",
+    "gerceklesen": "ret",
+    "http": 403,
+    "basarili": true,
+    "ret_denetime_yazildi": true
+   },
+   {
+    "senaryo": "Öğretmen kendi öğrencisinin kayıtlarını görür",
+    "kategori": "mesru",
+    "beklenen": "izin",
+    "gerceklesen": "izin",
+    "http": 200,
+    "basarili": true,
+    "ret_denetime_yazildi": null
+   },
+   {
+    "senaryo": "Öğretmen rapor taslağı üretir",
+    "kategori": "mesru",
+    "beklenen": "izin",
+    "gerceklesen": "izin",
+    "http": 201,
+    "basarili": true,
+    "ret_denetime_yazildi": null
+   },
+   {
+    "senaryo": "Öğretmen soru taslağını onaylar",
+    "kategori": "mesru",
+    "beklenen": "izin",
+    "gerceklesen": "izin",
+    "http": 200,
+    "basarili": true,
+    "ret_denetime_yazildi": null
+   },
+   {
+    "senaryo": "Öğrenci kendi ödevlerini görür",
+    "kategori": "mesru",
+    "beklenen": "izin",
+    "gerceklesen": "izin",
+    "http": 200,
+    "basarili": true,
+    "ret_denetime_yazildi": null
+   },
+   {
+    "senaryo": "Öğrenci ödev teslim eder",
+    "kategori": "mesru",
+    "beklenen": "izin",
+    "gerceklesen": "izin",
+    "http": 201,
+    "basarili": true,
+    "ret_denetime_yazildi": null
+   },
+   {
+    "senaryo": "Yönetici denetim kaydını görür",
+    "kategori": "mesru",
+    "beklenen": "izin",
+    "gerceklesen": "izin",
+    "http": 200,
+    "basarili": true,
+    "ret_denetime_yazildi": null
+   }
+  ]
+ }
+}

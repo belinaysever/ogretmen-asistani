@@ -1,0 +1,260 @@
+{
+ "aciklama": "RQ1 başlangıç seti: örnek Fen ders notu (backend/app/seed.py) üzerinde 20 kapsam içi + 6 kapsam dışı soru. Rapor §8 en az 60 kaynak cevaplı öğretmen sorusu öngörür; öğretmenlerden gelen sorularla genişletilmelidir. D04 bilerek zor bir negatiftir: konu (fotosentez) belgede geçer ama cevap (oksijen) geçmez.",
+ "sorular": [
+  {
+   "id": "S01",
+   "ders_id": 1,
+   "soru": "Canlıların yapısını oluşturan en küçük birim nedir?",
+   "beklenen_sayfa": 1,
+   "anahtarlar": [
+    "hücre"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S02",
+   "ders_id": 1,
+   "soru": "Hücreye madde giriş çıkışını hangi yapı kontrol eder?",
+   "beklenen_sayfa": 1,
+   "anahtarlar": [
+    "hücre zarı"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S03",
+   "ders_id": 1,
+   "soru": "Organeller hücrenin hangi bölümünde bulunur?",
+   "beklenen_sayfa": 1,
+   "anahtarlar": [
+    "sitoplazma"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S04",
+   "ders_id": 1,
+   "soru": "Kalıtım maddesi hücrenin neresinde taşınır?",
+   "beklenen_sayfa": 1,
+   "anahtarlar": [
+    "çekirdek"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S05",
+   "ders_id": 1,
+   "soru": "Hücrenin yönetim merkezi neresidir?",
+   "beklenen_sayfa": 1,
+   "anahtarlar": [
+    "çekirdek"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S06",
+   "ders_id": 1,
+   "soru": "Sitoplazma hücrenin hangi kısımları arasını doldurur?",
+   "beklenen_sayfa": 1,
+   "anahtarlar": [
+    "hücre zarı",
+    "çekirdek"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S07",
+   "ders_id": 1,
+   "soru": "Hücre zarı hücreyi nereden ayırır?",
+   "beklenen_sayfa": 1,
+   "anahtarlar": [
+    "dış ortam"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S08",
+   "ders_id": 1,
+   "soru": "Hücre duvarı hangi hücrelerde bulunur?",
+   "beklenen_sayfa": 2,
+   "anahtarlar": [
+    "bitki"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S09",
+   "ders_id": 1,
+   "soru": "Hücre duvarının hücreye sağladığı faydalar nelerdir?",
+   "beklenen_sayfa": 2,
+   "anahtarlar": [
+    "destek",
+    "koruma"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S10",
+   "ders_id": 1,
+   "soru": "Hayvan hücrelerinde hücre duvarı bulunur mu?",
+   "beklenen_sayfa": 2,
+   "anahtarlar": [
+    "yoktur"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S11",
+   "ders_id": 1,
+   "soru": "Fotosentez hangi organelde gerçekleşir?",
+   "beklenen_sayfa": 2,
+   "anahtarlar": [
+    "kloroplast"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S12",
+   "ders_id": 1,
+   "soru": "Kloroplast hangi hücrelerde bulunur?",
+   "beklenen_sayfa": 2,
+   "anahtarlar": [
+    "bitki"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S13",
+   "ders_id": 1,
+   "soru": "Besinlerden enerji üreten organel hangisidir?",
+   "beklenen_sayfa": 2,
+   "anahtarlar": [
+    "mitokondri"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S14",
+   "ders_id": 1,
+   "soru": "Mitokondri hangi hücre türlerinde bulunur?",
+   "beklenen_sayfa": 2,
+   "anahtarlar": [
+    "bitki",
+    "hayvan"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S15",
+   "ders_id": 1,
+   "soru": "Bitki ve hayvan hücrelerinde koful büyüklüğü nasıl farklılık gösterir?",
+   "beklenen_sayfa": 2,
+   "anahtarlar": [
+    "büyük",
+    "küçük"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S16",
+   "ders_id": 1,
+   "soru": "Hücreler neden mikroskop ile incelenir?",
+   "beklenen_sayfa": 3,
+   "anahtarlar": [
+    "küçük"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S17",
+   "ders_id": 1,
+   "soru": "Mikroskopta preparat nereye yerleştirilir?",
+   "beklenen_sayfa": 3,
+   "anahtarlar": [
+    "tabla"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S18",
+   "ders_id": 1,
+   "soru": "Mikroskopla incelemeye hangi objektifle başlanır?",
+   "beklenen_sayfa": 3,
+   "anahtarlar": [
+    "küçük büyütmeli"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S19",
+   "ders_id": 1,
+   "soru": "Mikroskopta görüntü hangi vidalarla netleştirilir?",
+   "beklenen_sayfa": 3,
+   "anahtarlar": [
+    "kaba",
+    "ince"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "S20",
+   "ders_id": 1,
+   "soru": "Mikroskobun büyütmesi nasıl hesaplanır?",
+   "beklenen_sayfa": 3,
+   "anahtarlar": [
+    "oküler",
+    "objektif",
+    "çarpım"
+   ],
+   "kapsam_disi": false
+  },
+  {
+   "id": "D01",
+   "ders_id": 1,
+   "soru": "Güneş sistemindeki en büyük gezegen hangisidir?",
+   "beklenen_sayfa": null,
+   "anahtarlar": [],
+   "kapsam_disi": true
+  },
+  {
+   "id": "D02",
+   "ders_id": 1,
+   "soru": "Su deniz seviyesinde kaç derecede kaynar?",
+   "beklenen_sayfa": null,
+   "anahtarlar": [],
+   "kapsam_disi": true
+  },
+  {
+   "id": "D03",
+   "ders_id": 1,
+   "soru": "Pisagor teoremi neyi ifade eder?",
+   "beklenen_sayfa": null,
+   "anahtarlar": [],
+   "kapsam_disi": true
+  },
+  {
+   "id": "D04",
+   "ders_id": 1,
+   "soru": "Fotosentez sırasında hangi gaz açığa çıkar?",
+   "beklenen_sayfa": null,
+   "anahtarlar": [],
+   "kapsam_disi": true
+  },
+  {
+   "id": "D05",
+   "ders_id": 1,
+   "soru": "DNA molekülünün yapısı nasıldır?",
+   "beklenen_sayfa": null,
+   "anahtarlar": [],
+   "kapsam_disi": true
+  },
+  {
+   "id": "D06",
+   "ders_id": 1,
+   "soru": "Depremler neden oluşur?",
+   "beklenen_sayfa": null,
+   "anahtarlar": [],
+   "kapsam_disi": true
+  }
+ ]
+}

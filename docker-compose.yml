@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-asistan}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-asistan}
+      POSTGRES_DB: ${POSTGRES_DB:-asistan}
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+
+  chroma:
+    image: chromadb/chroma:0.5.23
+    ports: ["8001:8000"]
+    volumes: [chroma_data:/chroma/chroma]
+
+volumes:
+  pgdata:
+  chroma_data:

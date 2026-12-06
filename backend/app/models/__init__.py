@@ -1,0 +1,20 @@
+"""Veri şeması (rapor §6)."""
+from app.models.entities import (  # noqa: F401
+    DenetimKaydi,
+    Ders,
+    DersBelgesi,
+    DersKaydi,
+    Kazanim,
+    Kullanici,
+    NotKaydi,
+    Odev,
+    Ogrenci,
+    OgrenciKaydi,
+    Pasaj,
+    Rubrik,
+    RubrikOlcutu,
+    Soru,
+    Taslak,
+    TaslakDurumu,
+    Teslim,
+)
