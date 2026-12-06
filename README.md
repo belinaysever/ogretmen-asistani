@@ -5,7 +5,7 @@ Belinay Sever · Melek Buğutekin
 
 Kaynak gösteren RAG ve görev sınırları belli üç ajanla öğretmene **taslak** üreten,
 **son onayı her zaman öğretmene bırakan** karar destek sistemi.
-Ayrıntılar: [`docs/proje_oneri_raporu.md`](docs/proje_oneri_raporu.md) · Mimari: [`docs/mimari.md`](docs/mimari.md)
+Ayrıntılar: [`docs/proje_oneri_raporu.md`](docs/proje_oneri_raporu.md) · Mimari: [`docs/mimari.md`](docs/mimari.md) · AI Teknik Eki: [`docs/ai_teknik_eki.md`](docs/ai_teknik_eki.md)
 
 ## Hızlı başlangıç
 
