@@ -13,6 +13,11 @@ class KullaniciOut(Orm):
     rol: str
 
 
+class DersIn(BaseModel):
+    ad: str = Field(min_length=2, max_length=120)
+    sinif: int = Field(ge=1, le=12)
+
+
 class DersOut(Orm):
     id: int
     ad: str
@@ -23,6 +28,10 @@ class DersOut(Orm):
 class KazanimIn(BaseModel):
     kod: str = ""
     kazanim_metni: str = Field(min_length=5)
+
+
+class TopluKazanimIn(BaseModel):
+    satirlar_metni: str = Field(min_length=5, max_length=30000)
 
 
 class KazanimOut(Orm):
@@ -37,6 +46,7 @@ class BelgeOut(Orm):
     id: int
     ders_id: int
     dosya_adi: str
+    materyal_turu: str = "ders_notu"
     surum: int
     aktif: bool
     sayfa_sayisi: int

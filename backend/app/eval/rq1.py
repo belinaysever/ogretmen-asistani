@@ -30,8 +30,12 @@ def calistir(db: Session, llm, soru_dosyasi: Path) -> dict:
         sayfalar = [b.sayfa for b in bulgular]
         rag = rag_yanit(llm, vdepo.ara, s["ders_id"], s["soru"])
         bel = belgesiz_yanit(llm, s["soru"], sayfa_metinleri[s["ders_id"]])
-        satir = {"id": s["id"], "soru": s["soru"], "kapsam_disi": s["kapsam_disi"],
-                 "beklenen_sayfa": s["beklenen_sayfa"], "getirilen_sayfalar": sayfalar}
+        satir = {
+            "id": s["id"], "soru": s["soru"], "kapsam_disi": s["kapsam_disi"],
+            "ders": s.get("ders", f"Ders #{s['ders_id']}"),
+            "kazanim_kodu": s.get("kazanim_kodu", "BELIRTILMEDI"),
+            "beklenen_sayfa": s["beklenen_sayfa"], "getirilen_sayfalar": sayfalar,
+        }
         if not s["kapsam_disi"]:
             beklenen = s["beklenen_sayfa"]
             sira = sayfalar.index(beklenen) + 1 if beklenen in sayfalar else None
@@ -48,8 +52,16 @@ def calistir(db: Session, llm, soru_dosyasi: Path) -> dict:
 
     ic = [r for r in satirlar if not r["kapsam_disi"]]
     dis = [r for r in satirlar if r["kapsam_disi"]]
+    ders_dagilimi: dict[str, int] = {}
+    kazanim_dagilimi: dict[str, int] = {}
+    for r in ic:
+        ders_dagilimi[r["ders"]] = ders_dagilimi.get(r["ders"], 0) + 1
+        kazanim_dagilimi[r["kazanim_kodu"]] = kazanim_dagilimi.get(r["kazanim_kodu"], 0) + 1
+
     sonuc = {
         "n_kapsam_ici": len(ic), "n_kapsam_disi": len(dis), "model": llm.name,
+        "ders_dagilimi": ders_dagilimi,
+        "kazanim_dagilimi": kazanim_dagilimi,
         "getirme": {
             "hit@1": oran(sum(r["hit1"] for r in ic), len(ic)),
             "hit@3": oran(sum(r["hit3"] for r in ic), len(ic)),

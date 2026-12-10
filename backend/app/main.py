@@ -78,7 +78,10 @@ if (_FRONTEND_DIST / "assets").is_dir():
 def _portal_index():
     index_dosya = _FRONTEND_DIST / "index.html"
     if index_dosya.is_file():
-        return FileResponse(index_dosya)
+        return FileResponse(
+            index_dosya,
+            headers={"Cache-Control": "no-cache, no-store, must-revalidate"},
+        )
     return {
         "uygulama": "Öğretmen Asistanı API",
         "docs": "/docs",

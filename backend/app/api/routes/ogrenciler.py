@@ -1,13 +1,13 @@
 """Öğrenci takibi ve veli raporu taslağı (rapor §5c, §7 aşama 5)."""
 from datetime import datetime, timezone
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Body, Depends, HTTPException
 from pydantic import BaseModel, Field
 from sqlalchemy import func
 from sqlalchemy.orm import Session
 
 from app.agents.base import AjanHatasi, VeriIzniYok
-from app.agents.rapor_ajani import RaporAjani
+from app.agents.rapor_ajani import RAPOR_SABLONLARI, RaporAjani
 from app.api.deps import Aktor, yetki_gerekli
 from app.core.config import settings
 from app.core.guvenlik import llm_hiz_siniri
@@ -20,6 +20,36 @@ from app.services import denetim, erisim
 from app.services.maskeleme import kisisel_veri_turleri
 
 router = APIRouter(tags=["öğrenci takibi"])
+
+
+class OgrenciKayitIn(BaseModel):
+    takma_kimlik: str = Field(min_length=3, max_length=40)
+
+
+@router.post("/dersler/{ders_id}/ogrenciler", status_code=201)
+def derse_ogrenci_ekle(
+    ders_id: int,
+    veri: OgrenciKayitIn,
+    aktor: Aktor = Depends(yetki_gerekli(Yetki.OGRENCI_KAYDI_GOR)),
+    db: Session = Depends(get_db),
+):
+    ders = erisim.ders_ogretmeni(db, aktor, ders_id)
+    kimlik = veri.takma_kimlik.strip().upper()
+    turler = kisisel_veri_turleri(kimlik, kimlik)
+    if turler:
+        raise HTTPException(422, "Öğrenci kodu kişisel veri içeremez; takma kimlik (ör. OGR-031) kullanın.")
+    ogr = db.query(Ogrenci).filter_by(takma_kimlik=kimlik).first()
+    if ogr is None:
+        ogr = Ogrenci(takma_kimlik=kimlik, sinif=ders.sinif)
+        db.add(ogr)
+        db.flush()
+    mevcut = db.query(DersKaydi).filter_by(ogrenci_id=ogr.id, ders_id=ders.id).first()
+    if mevcut:
+        raise HTTPException(409, f"{kimlik} bu derse zaten kayıtlı.")
+    db.add(DersKaydi(ogrenci_id=ogr.id, ders_id=ders.id))
+    db.commit()
+    denetim.kaydet(db, "ogrenci_ders_kaydi", aktor.rol, aktor.kullanici_id, hedef=f"ogrenci:{ogr.id}")
+    return {"id": ogr.id, "takma_kimlik": ogr.takma_kimlik, "kayit_sayisi": 0}
 
 
 @router.get("/dersler/{ders_id}/ogrenciler")
@@ -57,10 +87,27 @@ def kayitlar(ogrenci_id: int, aktor: Aktor = Depends(yetki_gerekli(Yetki.OGRENCI
     return {"takma_kimlik": ogr.takma_kimlik, "kayitlar": _kayitlar(db, aktor, ogr)}
 
 
+class RaporIstegiIn(BaseModel):
+    sablon: str = "genel_gelisim"
+
+
+@router.get("/rapor-sablonlari")
+def rapor_sablonlari(aktor: Aktor = Depends(yetki_gerekli(Yetki.RAPOR_TASLAGI_OLUSTUR))):
+    """Kullanılabilir veli bilgilendirme rapor şablonlarını döndürür (rapor §4)."""
+    return [{"kod": kod, "ad": bilgi["ad"], "yonerge": bilgi["yonerge"]} for kod, bilgi in RAPOR_SABLONLARI.items()]
+
+
 @router.post("/ogrenciler/{ogrenci_id}/rapor-taslagi", response_model=TaslakOut, status_code=201)
-def rapor_taslagi(ogrenci_id: int, aktor: Aktor = Depends(yetki_gerekli(Yetki.RAPOR_TASLAGI_OLUSTUR)),
-                  db: Session = Depends(get_db)):
+def rapor_taslagi(
+    ogrenci_id: int,
+    istek: RaporIstegiIn | None = Body(default=None),
+    aktor: Aktor = Depends(yetki_gerekli(Yetki.RAPOR_TASLAGI_OLUSTUR)),
+    db: Session = Depends(get_db),
+):
     ogr = erisim.ogretmenin_ogrencisi(db, aktor, ogrenci_id)
+    sablon = (istek.sablon if istek else "genel_gelisim") or "genel_gelisim"
+    if sablon not in RAPOR_SABLONLARI:
+        raise HTTPException(422, f"Geçersiz rapor şablonu: {sablon}")
     kayitlar = _kayitlar(db, aktor, ogr)
     if not kayitlar:
         # Dayanağı olmayan rapor üretilmez; diğer derslerin kayıtları da asla kullanılmaz.
@@ -69,7 +116,11 @@ def rapor_taslagi(ogrenci_id: int, aktor: Aktor = Depends(yetki_gerekli(Yetki.RA
     llm = get_llm()
     try:
         ajan = RaporAjani(llm)
-        sonuc = ajan.calistir({"ogrenci_takma_kimligi": ogr.takma_kimlik, "kayitlar": kayitlar})
+        sonuc = ajan.calistir({
+            "ogrenci_takma_kimligi": ogr.takma_kimlik,
+            "kayitlar": kayitlar,
+            "sablon": sablon,
+        })
     except (AjanHatasi, PermissionError) as e:
         denetim.kaydet(db, "rapor_taslagi", aktor.rol, aktor.kullanici_id, hedef=f"ogrenci:{ogrenci_id}",
                        sonuc="reddedildi", ayrinti={"neden": str(e)})
@@ -81,7 +132,8 @@ def rapor_taslagi(ogrenci_id: int, aktor: Aktor = Depends(yetki_gerekli(Yetki.RA
                     olusturan_ajan=ajan.ad, model=llm.name, olusturan_id=aktor.kullanici_id)
     db.add(taslak)
     db.commit()
-    denetim.kaydet(db, "rapor_taslagi", aktor.rol, aktor.kullanici_id, hedef=f"taslak:{taslak.id}")
+    denetim.kaydet(db, "rapor_taslagi", aktor.rol, aktor.kullanici_id, hedef=f"taslak:{taslak.id}",
+                   ayrinti={"sablon": sablon})
     return taslak
 
 

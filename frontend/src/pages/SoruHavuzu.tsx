@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { api, Soru } from "../api/client";
-import { Bolum, Hata, KaynakEtiketi, useIslem, useVeri } from "../components/ortak";
+import { Bolum, Hata, KaynakEtiketi, SORU_TURU_ETIKETI, ZORLUK_ETIKETI, useIslem, useVeri } from "../components/ortak";
 
 function SoruDuzenle({ s, bitti }: { s: Soru; bitti: () => void }) {
   const [metin, setMetin] = useState(s.metin);
@@ -38,14 +38,33 @@ function SoruDuzenle({ s, bitti }: { s: Soru; bitti: () => void }) {
   );
 }
 
-function Surumler({ id }: { id: number }) {
-  const { veri, hata } = useVeri(() => api.soruSurumleri(id), [id]);
+function Surumler({ id, yenile }: { id: number; yenile: () => void }) {
+  const { veri, hata, yukle } = useVeri(() => api.soruSurumleri(id), [id]);
+  const islem = useIslem();
   return (
     <div className="surumler">
-      <Hata mesaj={hata} />
+      <Hata mesaj={hata ?? islem.hata} />
       {veri?.map((v) => (
         <div key={v.id} className={v.aktif ? "" : "soluk"}>
-          <b>v{v.surum}</b> <small>{v.olusturma?.slice(0, 16).replace("T", " ")}{v.degisiklik_notu && ` · ${v.degisiklik_notu}`}</small>
+          <div className="satir" style={{ justifyContent: "space-between" }}>
+            <span>
+              <b>v{v.surum}</b>{" "}
+              <small>{v.olusturma?.slice(0, 16).replace("T", " ")}{v.degisiklik_notu && ` · ${v.degisiklik_notu}`}</small>
+            </span>
+            {!v.aktif && (
+              <button
+                className="ikincil kucuk"
+                disabled={islem.mesgul}
+                onClick={() => islem.calistir(async () => {
+                  await api.soruGeriAl(v.id);
+                  yukle();
+                  yenile();
+                })}
+              >
+                Bu sürüme geri dön
+              </button>
+            )}
+          </div>
           <div>{v.metin} <small>→ {v.cevap}</small></div>
         </div>
       ))}
@@ -60,7 +79,12 @@ function SoruKarti({ s, yenile }: { s: Soru; yenile: () => void }) {
     <li className={s.aktif ? "" : "soluk"}>
       {mod === "duzenle" ? <SoruDuzenle s={s} bitti={() => { setMod("gor"); yenile(); }} /> : (
         <>
-          <p><b>{s.metin}</b> <small>({s.soru_turu}, {s.zorluk}) · v{s.surum}{!s.aktif && " · arşiv"}</small></p>
+          <p>
+            <b>{s.metin}</b>{" "}
+            <span className="rozet">{SORU_TURU_ETIKETI[s.soru_turu] ?? s.soru_turu}</span>{" "}
+            <span className="rozet">{ZORLUK_ETIKETI[s.zorluk] ?? s.zorluk}</span>{" "}
+            <small>· v{s.surum}{!s.aktif && " · arşiv"}</small>
+          </p>
           {s.secenekler.length > 0 && <ul>{s.secenekler.map((o) =>
             <li key={o} className={o === s.cevap ? "dogru" : ""}>{o}</li>)}</ul>}
           {s.secenekler.length === 0 && <p>Cevap: {s.cevap}</p>}
@@ -75,7 +99,7 @@ function SoruKarti({ s, yenile }: { s: Soru; yenile: () => void }) {
                 islem.calistir(async () => { await api.soruArsivle(s.id); yenile(); });
             }}>Arşivle</button>}
           </div>
-          {mod === "surum" && <Surumler id={s.id} />}
+          {mod === "surum" && <Surumler id={s.id} yenile={yenile} />}
           <Hata mesaj={islem.hata} />
         </>
       )}
@@ -85,12 +109,15 @@ function SoruKarti({ s, yenile }: { s: Soru; yenile: () => void }) {
 
 export default function SoruHavuzu({ dersId }: { dersId: number }) {
   const [arsiv, setArsiv] = useState(false);
-  const [arama, setArama] = useState("");
+  const [aramaGirdi, setAramaGirdi] = useState("");
+  const [ragSorgu, setRagSorgu] = useState("");
   const [zorluk, setZorluk] = useState("tumu");
-  const { veri, hata, yukle } = useVeri(() => api.sorular(dersId, arsiv), [dersId, arsiv]);
+  const { veri, hata, yukle } = useVeri(() => api.sorular(dersId, arsiv, ragSorgu), [dersId, arsiv, ragSorgu]);
 
   const liste = (veri ?? []).filter((s) => {
-    const metinOk = !arama.trim() || s.metin.toLowerCase().includes(arama.trim().toLowerCase());
+    const metinOk = ragSorgu
+      ? true
+      : (!aramaGirdi.trim() || s.metin.toLowerCase().includes(aramaGirdi.trim().toLowerCase()));
     const zorlukOk = zorluk === "tumu" || s.zorluk === zorluk;
     return metinOk && zorlukOk;
   });
@@ -112,9 +139,25 @@ export default function SoruHavuzu({ dersId }: { dersId: number }) {
   };
 
   return (
-    <Bolum baslik="Soru havuzu (onaylı)" sag={
+    <Bolum baslik="Soru Havuzu (RAG Destekli & Sürümlü)" sag={
       <div className="satir">
-        <input placeholder="Sorularda ara…" value={arama} onChange={(e) => setArama(e.target.value)} style={{ minWidth: 160 }} />
+        <form className="satir" onSubmit={(e) => { e.preventDefault(); setRagSorgu(aramaGirdi.trim()); }}>
+          <input
+            placeholder="Kavramla RAG ara (ör. hücre zarı)…"
+            value={aramaGirdi}
+            onChange={(e) => {
+              setAramaGirdi(e.target.value);
+              if (!e.target.value.trim()) setRagSorgu("");
+            }}
+            style={{ minWidth: 200 }}
+          />
+          <button className="ikincil kucuk" type="submit">RAG Getir</button>
+          {ragSorgu && (
+            <button className="ikincil kucuk" type="button" onClick={() => { setAramaGirdi(""); setRagSorgu(""); }}>
+              Sıfırla
+            </button>
+          )}
+        </form>
         <select value={zorluk} onChange={(e) => setZorluk(e.target.value)}>
           <option value="tumu">Tüm zorluklar</option>
           <option value="kolay">Kolay</option>

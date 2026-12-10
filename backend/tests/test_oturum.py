@@ -71,3 +71,32 @@ def test_kapatilan_hesap_aninda_duser(client, db, uretim_kimligi):
     k.aktif = False
     db.commit()
     assert client.get("/ben", headers={"Authorization": f"Bearer {tok}"}).status_code == 401
+
+
+def test_sifre_degistirme_ve_ders_ogrenci_yonetimi(client, uretim_kimligi):
+    tok = _giris(client).json()["token"]
+    yetki = {"Authorization": f"Bearer {tok}"}
+
+    # Hatalı mevcut şifre reddedilir
+    assert client.post("/ben/sifre", headers=yetki,
+                       json={"mevcut_sifre": "yanlis", "yeni_sifre": "yeni1234"}).status_code == 401
+    # Geçerli şifre değişikliği
+    assert client.post("/ben/sifre", headers=yetki,
+                       json={"mevcut_sifre": DEMO_SIFRE, "yeni_sifre": "yeni1234"}).status_code == 200
+    assert _giris(client, sifre="yeni1234").status_code == 200
+
+    # Yeni ders oluşturma ve derse takma kimlikli öğrenci kaydetme
+    ders = client.post("/dersler", headers=yetki, json={"ad": "Sosyal Bilgiler", "sinif": 6})
+    assert ders.status_code == 201
+    ders_id = ders.json()["id"]
+
+    # Kişisel veri içeren öğrenci kodu reddedilir
+    assert client.post(f"/dersler/{ders_id}/ogrenciler", headers=yetki,
+                       json={"takma_kimlik": "05321234567"}).status_code == 422
+
+    ogr = client.post(f"/dersler/{ders_id}/ogrenciler", headers=yetki,
+                      json={"takma_kimlik": "ogr-031"})
+    assert ogr.status_code == 201 and ogr.json()["takma_kimlik"] == "OGR-031"
+    # Aynı öğrenci aynı derse ikinci kez eklenemez
+    assert client.post(f"/dersler/{ders_id}/ogrenciler", headers=yetki,
+                       json={"takma_kimlik": "OGR-031"}).status_code == 409

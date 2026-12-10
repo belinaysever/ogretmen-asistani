@@ -40,12 +40,15 @@ class Ders(Base):
 
 
 class DersBelgesi(Base):
-    """Öğretmen PDF'si. Aynı ada yeni dosya yüklenirse sürüm artar, eskisi pasif olur."""
+    """Öğretmen ders materyali (PDF, yıllık plan, kitap). Aynı ada yeni dosya yüklenirse sürüm artar."""
 
     __tablename__ = "ders_belgesi"
     id: Mapped[int] = mapped_column(primary_key=True)
     ders_id: Mapped[int] = mapped_column(ForeignKey("ders.id"))
     dosya_adi: Mapped[str] = mapped_column(String(255))
+    materyal_turu: Mapped[str] = mapped_column(
+        String(30), default="ders_notu", server_default="ders_notu"
+    )  # ders_notu | ders_kitabi | yillik_plan
     surum: Mapped[int] = mapped_column(Integer, default=1)
     aktif: Mapped[bool] = mapped_column(Boolean, default=True)
     sayfa_sayisi: Mapped[int] = mapped_column(Integer, default=0)

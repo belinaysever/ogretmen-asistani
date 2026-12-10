@@ -78,6 +78,12 @@ def _degerlendirme(b: dict) -> dict:
 
 def _rapor(b: dict) -> dict:
     o = b["ozet"]
+    sablon = b.get("sablon", "genel_gelisim")
+    giris = {
+        "genel_gelisim": "Sayın veli, dönem içi gelişim kayıtlarına ilişkin değerlendirmemiz aşağıdadır.",
+        "odev_katilim": "Sayın veli, ödev teslim düzeni ve ders içi katılım kayıtlarına ilişkin özetimiz aşağıdadır.",
+        "destek_isbirligi": "Sayın veli, okul-aile iş birliği kapsamında destek ve takip planı özetimiz aşağıdadır.",
+    }.get(sablon, "Sayın veli,")
     parcalar = []
     if o["olumlu"]:
         parcalar.append("Olumlu gelişmeler: " + " ".join(o["olumlu"]))
@@ -89,7 +95,7 @@ def _rapor(b: dict) -> dict:
         "olumlu_gelismeler": o["olumlu"],
         "destek_alanlari": o["destek"],
         "eksik_veriler": o["eksik"],
-        "veli_metni": "Sayın veli, " + " ".join(parcalar or ["bu dönem için yeterli kayıt yok."]),
+        "veli_metni": giris + " " + " ".join(parcalar or ["bu dönem için yeterli kayıt yok."]),
     }
 
 

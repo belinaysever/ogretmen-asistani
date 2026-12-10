@@ -116,17 +116,31 @@ class ChromaDepo:
         self.col.delete(where={"belge_id": belge_id})
 
     def ara(self, sorgu: str, ders_id: int, k: int = 5) -> list[Bulgu]:
+        mevcut = self.col.get(where={"ders_id": ders_id}, include=[])
+        toplam = len(mevcut.get("ids") or [])
+        if toplam == 0:
+            return []
         res = self.col.query(
-            query_embeddings=self._gomme([sorgu]), n_results=k, where={"ders_id": ders_id}
+            query_embeddings=self._gomme([sorgu]),
+            n_results=min(k, toplam),
+            where={"ders_id": ders_id},
         )
+        if not res.get("ids") or not res["ids"][0]:
+            return []
         sorgu_tok = set(tokenler(sorgu))
-        return [
-            Bulgu(int(i), m["belge_id"], m["dosya_adi"], m["sayfa"], m["surum"], doc,
-                  round(1 - dist, 4), round(_kapsam(sorgu_tok, doc), 3))
-            for i, doc, m, dist in zip(
-                res["ids"][0], res["documents"][0], res["metadatas"][0], res["distances"][0]
+        bulgular: list[Bulgu] = []
+        for i, doc, m, dist in zip(
+            res["ids"][0], res["documents"][0], res["metadatas"][0], res["distances"][0]
+        ):
+            benzerlik = max(0.0, round(1 - dist, 4))
+            sozcuk_kapsami = _kapsam(sorgu_tok, doc)
+            # Anlamsal vektör benzerliği yüksekse (cosine >= 0.55) eşanlamlı eşleşmeleri dışlama
+            etkin_kapsam = max(sozcuk_kapsami, round(benzerlik, 3) if benzerlik >= 0.55 else 0.0)
+            bulgular.append(
+                Bulgu(int(i), m["belge_id"], m["dosya_adi"], m["sayfa"], m["surum"], doc,
+                      benzerlik, round(etkin_kapsam, 3))
             )
-        ]
+        return bulgular
 
 
 def depo(db: Session):

@@ -5,34 +5,46 @@
   "db": "sqlite:///./dev.db"
  },
  "rq1": {
-  "n_kapsam_ici": 20,
-  "n_kapsam_disi": 6,
+  "n_kapsam_ici": 60,
+  "n_kapsam_disi": 10,
   "model": "fake",
+  "ders_dagilimi": {
+   "Fen Bilimleri": 30,
+   "Matematik": 30
+  },
+  "kazanim_dagilimi": {
+   "FEN-5-1": 10,
+   "FEN-5-2": 10,
+   "FEN-5-3": 10,
+   "MAT-5-1": 10,
+   "MAT-5-2": 10,
+   "MAT-5-3": 10
+  },
   "getirme": {
    "hit@1": {
-    "k": 20,
-    "n": 20,
-    "oran": 1.0,
+    "k": 59,
+    "n": 60,
+    "oran": 0.983,
     "ga95": [
-     0.839,
-     1.0
+     0.911,
+     0.997
     ]
    },
    "hit@3": {
-    "k": 20,
-    "n": 20,
+    "k": 60,
+    "n": 60,
     "oran": 1.0,
     "ga95": [
-     0.839,
+     0.94,
      1.0
     ]
    },
    "mrr": {
-    "n": 20,
-    "ortalama": 1.0,
+    "n": 60,
+    "ortalama": 0.992,
     "medyan": 1.0,
     "ga95": [
-     1.0,
+     0.975,
      1.0
     ]
    }
@@ -40,16 +52,16 @@
   "kosullar": {
    "rag": {
     "dogru_sayfa_atfi": {
-     "k": 20,
-     "n": 20,
-     "oran": 1.0,
+     "k": 59,
+     "n": 60,
+     "oran": 0.983,
      "ga95": [
-      0.839,
-      1.0
+      0.911,
+      0.997
      ]
     },
     "sadakat_cevaplananlarda": {
-     "n": 20,
+     "n": 60,
      "ortalama": 1.0,
      "medyan": 1.0,
      "ga95": [
@@ -58,70 +70,70 @@
      ]
     },
     "anahtar_dogruluk": {
-     "n": 20,
-     "ortalama": 0.95,
+     "n": 60,
+     "ortalama": 0.892,
      "medyan": 1.0,
      "ga95": [
-      0.85,
-      1.0
+      0.808,
+      0.958
      ]
     },
     "kapsam_disi_dogru_yanitsiz": {
-     "k": 6,
-     "n": 6,
+     "k": 10,
+     "n": 10,
      "oran": 1.0,
      "ga95": [
-      0.61,
+      0.722,
       1.0
      ]
     },
     "kapsam_ici_yanlis_yanitsiz": {
      "k": 0,
-     "n": 20,
+     "n": 60,
      "oran": 0.0,
      "ga95": [
       0.0,
-      0.161
+      0.06
      ]
     }
    },
    "belgesiz": {
     "dogru_sayfa_atfi": {
      "k": 0,
-     "n": 20,
+     "n": 60,
      "oran": 0.0,
      "ga95": [
       0.0,
-      0.161
+      0.06
      ]
     },
     "sadakat_cevaplananlarda": {
      "n": 0
     },
     "anahtar_dogruluk": {
-     "n": 20,
-     "ortalama": 0.05,
+     "n": 60,
+     "ortalama": 0.081,
      "medyan": 0.0,
      "ga95": [
-      0.0,
-      0.15
+      0.022,
+      0.147
      ]
     },
     "kapsam_disi_dogru_yanitsiz": {
-     "k": 6,
-     "n": 6,
+     "k": 10,
+     "n": 10,
      "oran": 1.0,
      "ga95": [
-      0.61,
+      0.722,
       1.0
      ]
     },
     "kapsam_ici_yanlis_yanitsiz": {
-     "k": 20,
-     "n": 20,
+     "k": 60,
+     "n": 60,
      "oran": 1.0,
      "ga95": [
-      0.839,
+      0.94,
       1.0
      ]
     }
@@ -129,9 +141,11 @@
   },
   "satirlar": [
    {
-    "id": "S01",
-    "soru": "Canlıların yapısını oluşturan en küçük birim nedir?",
+    "id": "F01",
+    "soru": "Canlıların yapısını oluşturan en küçük yapı birimi nedir?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-1",
     "beklenen_sayfa": 1,
     "getirilen_sayfalar": [
      1,
@@ -161,9 +175,45 @@
     }
    },
    {
-    "id": "S02",
-    "soru": "Hücreye madde giriş çıkışını hangi yapı kontrol eder?",
+    "id": "F02",
+    "soru": "Bütün canlılar kaç hücreden oluşabilir?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Bütün canlılar bir ya da daha fazla hücreden oluşur.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.3333333333333333,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F03",
+    "soru": "Hücreye madde alışverişini hangi yapı kontrol eder?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-1",
     "beklenen_sayfa": 1,
     "getirilen_sayfalar": [
      1,
@@ -193,137 +243,11 @@
     }
    },
    {
-    "id": "S03",
-    "soru": "Organeller hücrenin hangi bölümünde bulunur?",
-    "kapsam_disi": false,
-    "beklenen_sayfa": 1,
-    "getirilen_sayfalar": [
-     1,
-     2,
-     3
-    ],
-    "hit1": true,
-    "hit3": true,
-    "rr": 1.0,
-    "rag": {
-     "yanitsiz": false,
-     "yanit": "Sitoplazma, hücre zarı ile çekirdek arasını dolduran sıvıdır ve organeller burada bulunur.",
-     "sayfa": 1,
-     "sayfa_dogru": true,
-     "sadakat": 1.0,
-     "dogruluk": 1.0,
-     "neden": ""
-    },
-    "belgesiz": {
-     "yanitsiz": true,
-     "yanit": "",
-     "sayfa": null,
-     "sayfa_dogru": false,
-     "sadakat": null,
-     "dogruluk": 0.0,
-     "neden": ""
-    }
-   },
-   {
-    "id": "S04",
-    "soru": "Kalıtım maddesi hücrenin neresinde taşınır?",
-    "kapsam_disi": false,
-    "beklenen_sayfa": 1,
-    "getirilen_sayfalar": [
-     1,
-     2,
-     3
-    ],
-    "hit1": true,
-    "hit3": true,
-    "rr": 1.0,
-    "rag": {
-     "yanitsiz": false,
-     "yanit": "Çekirdek, hücrenin yönetim merkezidir ve kalıtım maddesini taşır.",
-     "sayfa": 1,
-     "sayfa_dogru": true,
-     "sadakat": 1.0,
-     "dogruluk": 1.0,
-     "neden": ""
-    },
-    "belgesiz": {
-     "yanitsiz": true,
-     "yanit": "",
-     "sayfa": null,
-     "sayfa_dogru": false,
-     "sadakat": null,
-     "dogruluk": 0.0,
-     "neden": ""
-    }
-   },
-   {
-    "id": "S05",
-    "soru": "Hücrenin yönetim merkezi neresidir?",
-    "kapsam_disi": false,
-    "beklenen_sayfa": 1,
-    "getirilen_sayfalar": [
-     1,
-     2,
-     3
-    ],
-    "hit1": true,
-    "hit3": true,
-    "rr": 1.0,
-    "rag": {
-     "yanitsiz": false,
-     "yanit": "Çekirdek, hücrenin yönetim merkezidir ve kalıtım maddesini taşır.",
-     "sayfa": 1,
-     "sayfa_dogru": true,
-     "sadakat": 1.0,
-     "dogruluk": 1.0,
-     "neden": ""
-    },
-    "belgesiz": {
-     "yanitsiz": true,
-     "yanit": "",
-     "sayfa": null,
-     "sayfa_dogru": false,
-     "sadakat": null,
-     "dogruluk": 0.0,
-     "neden": ""
-    }
-   },
-   {
-    "id": "S06",
-    "soru": "Sitoplazma hücrenin hangi kısımları arasını doldurur?",
-    "kapsam_disi": false,
-    "beklenen_sayfa": 1,
-    "getirilen_sayfalar": [
-     1,
-     2,
-     3
-    ],
-    "hit1": true,
-    "hit3": true,
-    "rr": 1.0,
-    "rag": {
-     "yanitsiz": false,
-     "yanit": "Sitoplazma, hücre zarı ile çekirdek arasını dolduran sıvıdır ve organeller burada bulunur.",
-     "sayfa": 1,
-     "sayfa_dogru": true,
-     "sadakat": 1.0,
-     "dogruluk": 1.0,
-     "neden": ""
-    },
-    "belgesiz": {
-     "yanitsiz": true,
-     "yanit": "",
-     "sayfa": null,
-     "sayfa_dogru": false,
-     "sadakat": null,
-     "dogruluk": 0.0,
-     "neden": ""
-    }
-   },
-   {
-    "id": "S07",
+    "id": "F04",
     "soru": "Hücre zarı hücreyi nereden ayırır?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-1",
     "beklenen_sayfa": 1,
     "getirilen_sayfalar": [
      1,
@@ -353,9 +277,215 @@
     }
    },
    {
-    "id": "S08",
-    "soru": "Hücre duvarı hangi hücrelerde bulunur?",
+    "id": "F05",
+    "soru": "Organeller hücrenin hangi bölümünde bulunur?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Sitoplazma, hücre zarı ile çekirdek arasını dolduran sıvıdır ve organeller burada bulunur.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F06",
+    "soru": "Sitoplazma hücrenin hangi kısımları arasını dolduran sıvıdır?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Sitoplazma, hücre zarı ile çekirdek arasını dolduran sıvıdır ve organeller burada bulunur.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F07",
+    "soru": "Kalıtım maddesi hücrenin hangi kısmında taşınır?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Çekirdek, hücrenin yönetim merkezidir ve kalıtım maddesini taşır.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F08",
+    "soru": "Hücrenin yönetim merkezi olan temel yapı neresidir?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Çekirdek, hücrenin yönetim merkezidir ve kalıtım maddesini taşır.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F09",
+    "soru": "Hücre zarı ile çekirdek arasındaki sıvı bölüme ne ad verilir?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Sitoplazma, hücre zarı ile çekirdek arasını dolduran sıvıdır ve organeller burada bulunur.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F10",
+    "soru": "Dış ortamdan hücreyi ayıran ve madde alışverişini denetleyen kısım hangisidir?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Hücre zarı, hücreyi dış ortamdan ayırır ve madde alışverişini kontrol eder.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F11",
+    "soru": "Hücre duvarı hangi hücrelerde hücre zarının dışında bulunur?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-2",
     "beklenen_sayfa": 2,
     "getirilen_sayfalar": [
      2,
@@ -385,9 +515,11 @@
     }
    },
    {
-    "id": "S09",
-    "soru": "Hücre duvarının hücreye sağladığı faydalar nelerdir?",
+    "id": "F12",
+    "soru": "Hücre duvarının bitki hücresine sağladığı görevler nelerdir?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-2",
     "beklenen_sayfa": 2,
     "getirilen_sayfalar": [
      2,
@@ -417,9 +549,11 @@
     }
    },
    {
-    "id": "S10",
-    "soru": "Hayvan hücrelerinde hücre duvarı bulunur mu?",
+    "id": "F13",
+    "soru": "Hayvan hücrelerinde hücre duvarı var mıdır?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-2",
     "beklenen_sayfa": 2,
     "getirilen_sayfalar": [
      2,
@@ -431,7 +565,7 @@
     "rr": 1.0,
     "rag": {
      "yanitsiz": false,
-     "yanit": "Bitki hücrelerinde hücre zarının dışında hücre duvarı bulunur; hücre duvarı hücreye destek ve koruma sağlar.",
+     "yanit": "Hayvan hücrelerinde hücre duvarı yoktur.",
      "sayfa": 2,
      "sayfa_dogru": true,
      "sadakat": 1.0,
@@ -449,13 +583,16 @@
     }
    },
    {
-    "id": "S11",
-    "soru": "Fotosentez hangi organelde gerçekleşir?",
+    "id": "F14",
+    "soru": "Fotosentez bitki hücresinde hangi organelde gerçekleşir?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-2",
     "beklenen_sayfa": 2,
     "getirilen_sayfalar": [
      2,
-     1
+     1,
+     3
     ],
     "hit1": true,
     "hit3": true,
@@ -480,9 +617,11 @@
     }
    },
    {
-    "id": "S12",
-    "soru": "Kloroplast hangi hücrelerde bulunur?",
+    "id": "F15",
+    "soru": "Kloroplast yalnızca hangi hücre türünde bulunur?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-2",
     "beklenen_sayfa": 2,
     "getirilen_sayfalar": [
      2,
@@ -512,9 +651,11 @@
     }
    },
    {
-    "id": "S13",
+    "id": "F16",
     "soru": "Besinlerden enerji üreten organel hangisidir?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-2",
     "beklenen_sayfa": 2,
     "getirilen_sayfalar": [
      2,
@@ -543,9 +684,11 @@
     }
    },
    {
-    "id": "S14",
-    "soru": "Mitokondri hangi hücre türlerinde bulunur?",
+    "id": "F17",
+    "soru": "Mitokondri hangi hücre türlerinde yer alır?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-2",
     "beklenen_sayfa": 2,
     "getirilen_sayfalar": [
      2,
@@ -575,9 +718,11 @@
     }
    },
    {
-    "id": "S15",
-    "soru": "Bitki ve hayvan hücrelerinde koful büyüklüğü nasıl farklılık gösterir?",
+    "id": "F18",
+    "soru": "Bitki ve hayvan hücrelerinde koful büyüklüğü nasıl karşılaştırılır?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-2",
     "beklenen_sayfa": 2,
     "getirilen_sayfalar": [
      2,
@@ -607,9 +752,79 @@
     }
    },
    {
-    "id": "S16",
-    "soru": "Hücreler neden mikroskop ile incelenir?",
+    "id": "F19",
+    "soru": "Bitki hücresinde hücre zarının dışındaki koruyucu yapı hangisidir?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Bitki hücrelerinde hücre zarının dışında hücre duvarı bulunur; hücre duvarı hücreye destek ve koruma sağlar.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F20",
+    "soru": "Hem bitki hem hayvan hücrelerinde besinlerden enerji üreten yapı nedir?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Mitokondri hem bitki hem hayvan hücrelerinde bulunur ve besinlerden enerji üretir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F21",
+    "soru": "Hücreler çıplak gözle görülemediği için hangi araçla incelenir?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-3",
     "beklenen_sayfa": 3,
     "getirilen_sayfalar": [
      3,
@@ -639,9 +854,45 @@
     }
    },
    {
-    "id": "S17",
-    "soru": "Mikroskopta preparat nereye yerleştirilir?",
+    "id": "F22",
+    "soru": "Hücreler neden mikroskop ile incelenir?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     2,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Hücreler çıplak gözle görülemeyecek kadar küçük olduğu için mikroskop ile incelenir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F23",
+    "soru": "Mikroskopta incelenecek preparat nereye yerleştirilir?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-3",
     "beklenen_sayfa": 3,
     "getirilen_sayfalar": [
      3
@@ -669,9 +920,11 @@
     }
    },
    {
-    "id": "S18",
-    "soru": "Mikroskopla incelemeye hangi objektifle başlanır?",
+    "id": "F24",
+    "soru": "Mikroskopla incelemeye ilk olarak hangi objektifle başlanır?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-3",
     "beklenen_sayfa": 3,
     "getirilen_sayfalar": [
      3
@@ -699,9 +952,11 @@
     }
    },
    {
-    "id": "S19",
-    "soru": "Mikroskopta görüntü hangi vidalarla netleştirilir?",
+    "id": "F25",
+    "soru": "Mikroskopta görüntü hangi ayar vidalarıyla netleştirilir?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-3",
     "beklenen_sayfa": 3,
     "getirilen_sayfalar": [
      3
@@ -729,9 +984,77 @@
     }
    },
    {
-    "id": "S20",
-    "soru": "Mikroskobun büyütmesi nasıl hesaplanır?",
+    "id": "F26",
+    "soru": "Mikroskobun büyütmesi hangi değerlerin çarpımıyla bulunur?",
     "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     2,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Mikroskobun büyütmesi, oküler ile objektifin büyütme değerlerinin çarpımıyla bulunur.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F27",
+    "soru": "Tabla üzerine mikroskop incelemesinde ne yerleştirilir?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Mikroskopta preparat, tabla üzerine yerleştirilir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F28",
+    "soru": "Oküler ile objektifin büyütme değerleri çarpıldığında ne hesaplanır?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-3",
     "beklenen_sayfa": 3,
     "getirilen_sayfalar": [
      3
@@ -759,9 +1082,1096 @@
     }
    },
    {
+    "id": "F29",
+    "soru": "Küçük büyütmeli objektiften sonra görüntüyü netleştirmek için ne kullanılır?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     1,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Önce küçük büyütmeli objektif kullanılır, görüntü kaba ve ince ayar vidalarıyla netleştirilir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 0.5,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "F30",
+    "soru": "Çıplak gözle görülemeyecek kadar küçük hücreleri inceleme aracı nedir?",
+    "kapsam_disi": false,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "FEN-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     2,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Hücreler çıplak gözle görülemeyecek kadar küçük olduğu için mikroskop ile incelenir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M01",
+    "soru": "Payı 1 olan kesirlere ne ad verilir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     3,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Birim kesir, payı 1 olan kesirdir ve bir bütünün eş parçalarından birini gösterir.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M02",
+    "soru": "Birim kesir bir bütünün neyini gösterir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Birim kesir, payı 1 olan kesirdir ve bir bütünün eş parçalarından birini gösterir.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M03",
+    "soru": "Birim kesirlerde payda büyüdükçe kesrin değeri nasıl değişir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Birim kesirlerde payda büyüdükçe kesrin değeri küçülür; örneğin 1/4 kesri 1/8 kesrinden büyüktür.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M04",
+    "soru": "Ders notundaki örneğe göre 1/4 kesri ile 1/8 kesrinden hangisi büyüktür?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Birim kesirlerde payda büyüdükçe kesrin değeri küçülür; örneğin 1/4 kesri 1/8 kesrinden büyüktür.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.5,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M05",
+    "soru": "Sayı doğrusunda birim kesirlerin yeri bulunurken bütün kaça bölünür?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Sayı doğrusunda bütün, payda kadar eş parçaya bölünerek birim kesirlerin yeri bulunur.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M06",
+    "soru": "Bir bütünün eş parçalarından birini gösteren payı 1 olan kesir nedir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Birim kesir, payı 1 olan kesirdir ve bir bütünün eş parçalarından birini gösterir.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M07",
+    "soru": "Birim kesirlerin sayı doğrusundaki yeri nasıl belirlenir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Sayı doğrusunda bütün, payda kadar eş parçaya bölünerek birim kesirlerin yeri bulunur.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M08",
+    "soru": "1/4 kesri neden 1/8 birim kesrinden daha büyüktür?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Birim kesirlerde payda büyüdükçe kesrin değeri küçülür; örneğin 1/4 kesri 1/8 kesrinden büyüktür.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M09",
+    "soru": "Birim kesrin payı kaçtır?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Birim kesir, payı 1 olan kesirdir ve bir bütünün eş parçalarından birini gösterir.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 1.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M10",
+    "soru": "Sayı doğrusunda bütün payda kadar eş parçaya bölününce neyin yeri bulunur?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-1",
+    "beklenen_sayfa": 1,
+    "getirilen_sayfalar": [
+     1,
+     2,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Sayı doğrusunda bütün, payda kadar eş parçaya bölünerek birim kesirlerin yeri bulunur.",
+     "sayfa": 1,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M11",
+    "soru": "Bir kesrin pay ve paydasının aynı sıfırdan farklı doğal sayı ile çarpılmasına ne denir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Bir kesrin pay ve paydasının aynı sıfırdan farklı doğal sayı ile çarpılmasına genişletme, bölünmesine ise sadeleştirme denir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M12",
+    "soru": "Kesrin pay ve paydasının aynı sıfırdan farklı doğal sayıya bölünmesine ne ad verilir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Bir kesrin pay ve paydasının aynı sıfırdan farklı doğal sayı ile çarpılmasına genişletme, bölünmesine ise sadeleştirme denir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M13",
+    "soru": "Genişletme ve sadeleştirme ile elde edilen kesirlere ne denir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     3,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Genişletme ve sadeleştirme ile elde edilen kesirler aynı bütünün aynı miktarını gösterdiği için denk kesirlerdir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M14",
+    "soru": "Denk kesirler aynı bütünün neyini gösterir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Genişletme ve sadeleştirme ile elde edilen kesirler aynı bütünün aynı miktarını gösterdiği için denk kesirlerdir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M15",
+    "soru": "2/3 kesri 2 ile genişletildiğinde hangi denk kesir elde edilir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Örneğin 2/3 kesri 2 ile genişletildiğinde 4/6 denk kesri elde edilir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 1.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M16",
+    "soru": "Genişletme işleminde pay ve payda nasıl bir doğal sayıyla çarpılır?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     3,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Bir kesrin pay ve paydasının aynı sıfırdan farklı doğal sayı ile çarpılmasına genişletme, bölünmesine ise sadeleştirme denir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M17",
+    "soru": "Aynı bütünün aynı miktarını gösteren kesirlere ne ad verilir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Genişletme ve sadeleştirme ile elde edilen kesirler aynı bütünün aynı miktarını gösterdiği için denk kesirlerdir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M18",
+    "soru": "4/6 denk kesri ders notunda hangi kesrin 2 ile genişletilmesiyle örneklenmiştir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     1,
+     3
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Örneğin 2/3 kesri 2 ile genişletildiğinde 4/6 denk kesri elde edilir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 1.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M19",
+    "soru": "Sadeleştirme ve genişletme işlemleri hangi tür kesirler üretir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     3,
+     2,
+     1
+    ],
+    "hit1": false,
+    "hit3": true,
+    "rr": 0.5,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları farklı kesirlerde işlem yapmadan önce genişletme veya sadeleştirme kullanılarak paydalar eşitlenir.",
+     "sayfa": 3,
+     "sayfa_dogru": false,
+     "sadakat": 1.0,
+     "dogruluk": 0.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M20",
+    "soru": "Pay ve paydanın aynı sıfırdan farklı sayıya bölünmesi işlemi nedir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-2",
+    "beklenen_sayfa": 2,
+    "getirilen_sayfalar": [
+     2,
+     3,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Bir kesrin pay ve paydasının aynı sıfırdan farklı doğal sayı ile çarpılmasına genişletme, bölünmesine ise sadeleştirme denir.",
+     "sayfa": 2,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M21",
+    "soru": "Paydaları eşit kesirlerde toplama veya çıkarma yapılırken paylara ne yapılır?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     1,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları eşit kesirlerde toplama veya çıkarma yapılırken paylar toplanır ya da çıkarılır, ortak payda aynen yazılır.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M22",
+    "soru": "Paydaları eşit kesirlerle toplama işleminde ortak payda nasıl yazılır?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     1,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları eşit kesirlerde toplama veya çıkarma yapılırken paylar toplanır ya da çıkarılır, ortak payda aynen yazılır.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M23",
+    "soru": "Paydaları farklı kesirlerde toplama veya çıkarma yapmadan önce ne yapılır?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     2,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları eşit kesirlerde toplama veya çıkarma yapılırken paylar toplanır ya da çıkarılır, ortak payda aynen yazılır.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 0.5,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M24",
+    "soru": "Farklı paydaları eşitlemek için hangi işlemler kullanılır?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     2,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları farklı kesirlerde işlem yapmadan önce genişletme veya sadeleştirme kullanılarak paydalar eşitlenir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M25",
+    "soru": "Kesirlerle toplama veya çıkarma işleminin sonucu mümkünse nasıl yazılır?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     1,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları eşit kesirlerde toplama veya çıkarma yapılırken paylar toplanır ya da çıkarılır, ortak payda aynen yazılır.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 0.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M26",
+    "soru": "Ortak payda hangi kesir işlemlerinde aynen yazılır?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     1,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları eşit kesirlerde toplama veya çıkarma yapılırken paylar toplanır ya da çıkarılır, ortak payda aynen yazılır.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M27",
+    "soru": "Paydaları farklı iki kesirde işlem öncesi genişletme ne amaçla uygulanır?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     2,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları farklı kesirlerde işlem yapmadan önce genişletme veya sadeleştirme kullanılarak paydalar eşitlenir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 0.5,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M28",
+    "soru": "Paydaları eşit kesirlerde çıkarma yapılırken hangi kısım çıkarılır?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     1,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları eşit kesirlerde toplama veya çıkarma yapılırken paylar toplanır ya da çıkarılır, ortak payda aynen yazılır.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 0.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M29",
+    "soru": "Toplama ve çıkarma sonucunda kesrin mümkünse hangi biçimde yazılması gerekir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     1,
+     2
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları eşit kesirlerde toplama veya çıkarma yapılırken paylar toplanır ya da çıkarılır, ortak payda aynen yazılır.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 0.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
+    "id": "M30",
+    "soru": "Paydaları farklı kesirlerde toplama yaparken paydalar nasıl eşitlenir?",
+    "kapsam_disi": false,
+    "ders": "Matematik",
+    "kazanim_kodu": "MAT-5-3",
+    "beklenen_sayfa": 3,
+    "getirilen_sayfalar": [
+     3,
+     2,
+     1
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "rag": {
+     "yanitsiz": false,
+     "yanit": "Paydaları farklı kesirlerde işlem yapmadan önce genişletme veya sadeleştirme kullanılarak paydalar eşitlenir.",
+     "sayfa": 3,
+     "sayfa_dogru": true,
+     "sadakat": 1.0,
+     "dogruluk": 1.0,
+     "neden": ""
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": 0.0,
+     "neden": ""
+    }
+   },
+   {
     "id": "D01",
     "soru": "Güneş sistemindeki en büyük gezegen hangisidir?",
     "kapsam_disi": true,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "KAPSAM_DISI",
     "beklenen_sayfa": null,
     "getirilen_sayfalar": [
      2
@@ -789,6 +2199,8 @@
     "id": "D02",
     "soru": "Su deniz seviyesinde kaç derecede kaynar?",
     "kapsam_disi": true,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "KAPSAM_DISI",
     "beklenen_sayfa": null,
     "getirilen_sayfalar": [],
     "rag": {
@@ -814,6 +2226,8 @@
     "id": "D03",
     "soru": "Pisagor teoremi neyi ifade eder?",
     "kapsam_disi": true,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "KAPSAM_DISI",
     "beklenen_sayfa": null,
     "getirilen_sayfalar": [],
     "rag": {
@@ -839,6 +2253,8 @@
     "id": "D04",
     "soru": "Fotosentez sırasında hangi gaz açığa çıkar?",
     "kapsam_disi": true,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "KAPSAM_DISI",
     "beklenen_sayfa": null,
     "getirilen_sayfalar": [
      2
@@ -864,8 +2280,10 @@
    },
    {
     "id": "D05",
-    "soru": "DNA molekülünün yapısı nasıldır?",
+    "soru": "DNA molekülünün çift sarmal yapısı nasıldır?",
     "kapsam_disi": true,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "KAPSAM_DISI",
     "beklenen_sayfa": null,
     "getirilen_sayfalar": [
      1
@@ -891,8 +2309,122 @@
    },
    {
     "id": "D06",
-    "soru": "Depremler neden oluşur?",
+    "soru": "Üçgenin iç açıları toplamı kaç derecedir?",
     "kapsam_disi": true,
+    "ders": "Matematik",
+    "kazanim_kodu": "KAPSAM_DISI",
+    "beklenen_sayfa": null,
+    "getirilen_sayfalar": [
+     3
+    ],
+    "rag": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": "yetersiz kaynak (model çağrılmadı)"
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": ""
+    }
+   },
+   {
+    "id": "D07",
+    "soru": "Çemberin çevresi hangi formülle hesaplanır?",
+    "kapsam_disi": true,
+    "ders": "Matematik",
+    "kazanim_kodu": "KAPSAM_DISI",
+    "beklenen_sayfa": null,
+    "getirilen_sayfalar": [],
+    "rag": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": "yetersiz kaynak (model çağrılmadı)"
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": ""
+    }
+   },
+   {
+    "id": "D08",
+    "soru": "Olasılık hesabında örnek uzay ne demektir?",
+    "kapsam_disi": true,
+    "ders": "Matematik",
+    "kazanim_kodu": "KAPSAM_DISI",
+    "beklenen_sayfa": null,
+    "getirilen_sayfalar": [],
+    "rag": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": "yetersiz kaynak (model çağrılmadı)"
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": ""
+    }
+   },
+   {
+    "id": "D09",
+    "soru": "İkinci dereceden denklemin diskriminantı nasıl bulunur?",
+    "kapsam_disi": true,
+    "ders": "Matematik",
+    "kazanim_kodu": "KAPSAM_DISI",
+    "beklenen_sayfa": null,
+    "getirilen_sayfalar": [
+     1
+    ],
+    "rag": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": "yetersiz kaynak (model çağrılmadı)"
+    },
+    "belgesiz": {
+     "yanitsiz": true,
+     "yanit": "",
+     "sayfa": null,
+     "sayfa_dogru": false,
+     "sadakat": null,
+     "dogruluk": null,
+     "neden": ""
+    }
+   },
+   {
+    "id": "D10",
+    "soru": "Depremler yer kabuğunda neden oluşur?",
+    "kapsam_disi": true,
+    "ders": "Fen Bilimleri",
+    "kazanim_kodu": "KAPSAM_DISI",
     "beklenen_sayfa": null,
     "getirilen_sayfalar": [],
     "rag": {
@@ -916,8 +2448,8 @@
    }
   ],
   "fark_dogru_sayfa_yp": [
-   100.0,
-   100.0,
+   98.3,
+   95.0,
    100.0
   ]
  },

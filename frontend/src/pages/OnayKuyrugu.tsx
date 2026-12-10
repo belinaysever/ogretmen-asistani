@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { api, OlcutDeg, Taslak, UretilenSoru } from "../api/client";
 import {
-  Bolum, DurumRozeti, GOREV_ETIKETI, Hata, KaynakEtiketi, Uyarilar, useIslem, useVeri,
+  AJAN_ETIKETI, Bolum, DurumRozeti, GOREV_ETIKETI, Hata, KaynakEtiketi, Uyarilar, useIslem, useVeri,
 } from "../components/ortak";
 
 const BEKLEYEN = ["ogretmen_onayi_bekliyor", "duzenlendi"];
@@ -106,6 +106,8 @@ function Liste({ ogeler }: { ogeler: string[] }) {
 
 function RaporDuzenleyici({ metin, degis, salt }: { metin: any; degis: (m: any) => void; salt: boolean }) {
   const [kopyalandi, setKopyalandi] = useState(false);
+  const [onizlemeAcik, setOnizlemeAcik] = useState(salt);
+  const sablonAdi = metin.sablon_adi || "Dönem İçi Genel Gelişim Şablonu";
   const kopyala = async () => {
     try {
       await navigator.clipboard.writeText(metin.veli_metni);
@@ -116,6 +118,7 @@ function RaporDuzenleyici({ metin, degis, salt }: { metin: any; degis: (m: any) 
   const indir = () => {
     const icerik = [
       `VELİ BİLGİLENDİRME RAPORU (${metin.ogrenci})`,
+      `Şablon: ${sablonAdi}`,
       "=".repeat(44),
       "",
       metin.veli_metni,
@@ -133,21 +136,45 @@ function RaporDuzenleyici({ metin, degis, salt }: { metin: any; degis: (m: any) 
   };
   return (
     <>
-      <p>Öğrenci: <b>{metin.ogrenci}</b></p>
+      <div className="satir" style={{ justifyContent: "space-between", marginBottom: 6 }}>
+        <span>Öğrenci: <b>{metin.ogrenci}</b> · <span className="rozet">{sablonAdi}</span></span>
+        <button className="ikincil kucuk" type="button" onClick={() => setOnizlemeAcik(!onizlemeAcik)}>
+          {onizlemeAcik ? "Düzenleme Görünümü" : "Veli Raporu Önizlemesi"}
+        </button>
+      </div>
       <div className="iki-sutun">
         <div><h4>Olumlu gelişmeler</h4><Liste ogeler={metin.olumlu_gelismeler} /></div>
         <div><h4>Destek alanları</h4><Liste ogeler={metin.destek_alanlari} /></div>
       </div>
       {metin.eksik_veriler.length > 0 && <><h4>Eksik veriler</h4>
         <ul>{metin.eksik_veriler.map((x: string) => <li key={x}>{x}</li>)}</ul></>}
-      <label>Veli metni
-        <textarea rows={6} disabled={salt} value={metin.veli_metni}
-          onChange={(e) => degis({ ...metin, veli_metni: e.target.value })} />
-      </label>
+      {onizlemeAcik ? (
+        <div className="veli-onizleme-karti">
+          <div className="veli-onizleme-baslik">
+            <div>
+              <b>VELİ BİLGİLENDİRME ÖZETİ</b>
+              <div><small>Öğrenci Kodu: {metin.ogrenci} · {sablonAdi}</small></div>
+            </div>
+            <span className="rozet">{salt ? "Öğretmen Onaylı Önizleme" : "Taslak Önizleme"}</span>
+          </div>
+          <div className="veli-onizleme-metin">{metin.veli_metni}</div>
+          <small className="ipucu">
+            Bu belge sistem tarafından dışarıya otomatik gönderilmez; yalnızca öğretmen kontrolünde paylaşılır.
+          </small>
+        </div>
+      ) : (
+        <label>Veli metni
+          <textarea rows={6} disabled={salt} value={metin.veli_metni}
+            onChange={(e) => degis({ ...metin, veli_metni: e.target.value })} />
+        </label>
+      )}
       {salt && (
         <div className="satir">
           <button className="ikincil" onClick={kopyala}>{kopyalandi ? "Kopyalandı ✓" : "Metni kopyala"}</button>
           <button className="ikincil" onClick={indir}>Raporu indir (.txt)</button>
+          <button className="ikincil" onClick={() => { setOnizlemeAcik(true); setTimeout(() => window.print(), 60); }}>
+            Yazdır / PDF Kaydet
+          </button>
         </div>
       )}
       <details><summary>Hesaplanan özet (kaynak veriler)</summary>
@@ -183,7 +210,10 @@ function TaslakKarti({ t, yenile }: { t: Taslak; yenile: () => void }) {
   return (
     <article className={`kart ${t.belirsiz ? "kart-belirsiz" : ""}`}>
       <header className="kart-baslik">
-        <span>#{t.id} · {GOREV_ETIKETI[t.gorev]} · <small>{t.olusturan_ajan} / {t.model}</small></span>
+        <span>
+          <b>#{t.id} · {GOREV_ETIKETI[t.gorev]}</b>{" "}
+          <small>· {AJAN_ETIKETI[t.olusturan_ajan] ?? t.olusturan_ajan} ({t.model})</small>
+        </span>
         <DurumRozeti durum={t.durum} />
       </header>
       <Uyarilar liste={t.uyarilar} />
@@ -220,7 +250,7 @@ export default function OnayKuyrugu({ degisti }: { degisti?: () => void } = {}) 
   });
 
   return (
-    <Bolum baslik="Onay kuyruğu" sag={
+    <Bolum baslik="Onay Kuyruğu" sag={
       <div className="satir">
         <select value={gorevFiltre} onChange={(e) => setGorevFiltre(e.target.value)}>
           <option value="tumu">Tüm görevler</option>

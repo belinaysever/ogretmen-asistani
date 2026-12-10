@@ -10,9 +10,33 @@ export const DURUM_ETIKETI: Record<string, string> = {
 };
 
 export const GOREV_ETIKETI: Record<string, string> = {
-  soru: "Soru taslağı",
-  degerlendirme: "Değerlendirme taslağı",
-  rapor: "Veli raporu taslağı",
+  soru: "Soru Taslağı",
+  degerlendirme: "Değerlendirme Taslağı",
+  rapor: "Veli Raporu Taslağı",
+};
+
+export const AJAN_ETIKETI: Record<string, string> = {
+  soru_olusturma: "Soru Oluşturma Ajanı",
+  odev_degerlendirme: "Ödev Değerlendirme Ajanı",
+  analiz_rapor: "Analiz & Rapor Ajanı",
+};
+
+export const SORU_TURU_ETIKETI: Record<string, string> = {
+  coktan_secmeli: "Çoktan Seçmeli",
+  dogru_yanlis: "Doğru / Yanlış",
+  acik_uclu: "Açık Uçlu",
+};
+
+export const ZORLUK_ETIKETI: Record<string, string> = {
+  kolay: "Kolay",
+  orta: "Orta",
+  zor: "Zor",
+};
+
+export const MATERYAL_TURU_ETIKETI: Record<string, string> = {
+  ders_notu: "Ders Notu",
+  ders_kitabi: "Ders Kitabı",
+  yillik_plan: "Yıllık Plan",
 };
 
 export function DurumRozeti({ durum }: { durum: string }) {

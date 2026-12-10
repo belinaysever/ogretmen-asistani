@@ -21,6 +21,7 @@ from app.schemas.taslak import TaslakGuncelle, TaslakOut
 from app.services import denetim, erisim
 from app.services.maskeleme import kisisel_veri_turleri
 from app.services.onay import gecis_gecerli_mi
+from app.services.pedagoji import onyargi_ve_etiket_denetle
 
 router = APIRouter(prefix="/taslaklar", tags=["onay kuyruğu"])
 
@@ -130,15 +131,30 @@ def karar_ver(
         if taslak.gorev == "rapor" and "ozet" in taslak.taslak_metni:
             izinli = _sayilar(str(taslak.taslak_metni["ozet"]))
             dogrulanamayan = _sayilar(taslak.taslak_metni["veli_metni"]) - izinli
-            uyarilar = [u for u in (taslak.uyarilar or []) if not u.startswith("Veli metninde kayıtlarda karşılığı olmayan")]
+            pedagoji_uyari = onyargi_ve_etiket_denetle(taslak.taslak_metni["veli_metni"])
+            uyarilar = [
+                u for u in (taslak.uyarilar or [])
+                if not u.startswith("Veli metninde kayıtlarda karşılığı olmayan")
+                and not u.startswith("Pedagojik önyargı/etiketleme uyarısı:")
+            ]
+            eklenecekler = []
             if dogrulanamayan:
-                uyarilar.insert(
-                    0,
+                eklenecekler.append(
                     "Veli metninde kayıtlarda karşılığı olmayan sayılar var: "
-                    + ", ".join(sorted(dogrulanamayan)) + ". Kontrol edin.",
+                    + ", ".join(sorted(dogrulanamayan)) + ". Kontrol edin."
                 )
-            taslak.uyarilar = uyarilar
-            taslak.belirsiz = bool(dogrulanamayan)
+            eklenecekler.extend(pedagoji_uyari)
+            taslak.uyarilar = eklenecekler + uyarilar
+            taslak.belirsiz = bool(dogrulanamayan) or bool(pedagoji_uyari)
+        elif taslak.gorev == "degerlendirme":
+            pedagoji_uyari = onyargi_ve_etiket_denetle(taslak.taslak_metni.get("genel_geri_bildirim", ""))
+            uyarilar = [
+                u for u in (taslak.uyarilar or [])
+                if not u.startswith("Pedagojik önyargı/etiketleme uyarısı:")
+            ]
+            taslak.uyarilar = pedagoji_uyari + uyarilar
+            if pedagoji_uyari:
+                taslak.belirsiz = True
     taslak.durum = hedef_durum
     if hedef_durum in (TaslakDurumu.ONAYLANDI, TaslakDurumu.REDDEDILDI):
         taslak.karar_tarihi = datetime.now(timezone.utc).replace(tzinfo=None)

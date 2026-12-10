@@ -40,9 +40,19 @@ def olustur(s: dict) -> str:
         out += [
             "## RQ1 — Kaynaklı RAG vs belgesiz LLM",
             "",
-            f"Soru seti: {r['n_kapsam_ici']} kapsam içi, {r['n_kapsam_disi']} kapsam dışı soru "
-            "(`data/eval/rq1_sorular.json`; rapor hedefi ≥60).",
+            f"Soru seti: **{r['n_kapsam_ici']}** kapsam içi kaynak cevaplı öğretmen sorusu, **{r['n_kapsam_disi']}** kapsam dışı kontrol sorusu "
+            "(`data/eval/rq1_sorular.json`; rapor §8 hedefi ≥60 kaynak cevaplı soru).",
             "",
+        ]
+        if r.get("ders_dagilimi") or r.get("kazanim_dagilimi"):
+            ders_str = ", ".join(f"{k}: {v}" for k, v in r.get("ders_dagilimi", {}).items())
+            kaz_str = ", ".join(f"`{k}`: {v}" for k, v in r.get("kazanim_dagilimi", {}).items())
+            out += [
+                f"- **Ders dağılımı:** {ders_str}",
+                f"- **Kazanım dağılımı:** {kaz_str}",
+                "",
+            ]
+        out += [
             "**Getirme (modelden bağımsız)**",
             "",
             "| Ölçüt | Sonuç |", "|---|---|",

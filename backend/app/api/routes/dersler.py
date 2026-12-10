@@ -1,18 +1,25 @@
-"""Dersler, kazanımlar, ders belgeleri ve RAG araması (rapor §7 aşama 2)."""
+"""Dersler, kazanımlar, ders belgeleri, RAG araması ve kaynaklı yanıt (rapor §4, §7 aşama 2, §10 çıktı 4)."""
+import re
+
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
+from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
+from app.agents.base import AjanHatasi
 from app.api.deps import Aktor, aktif_kullanici, yetki_gerekli
 from app.core.config import settings
+from app.core.guvenlik import llm_hiz_siniri
 from app.core.roles import Rol, Yetki
 from app.db.session import get_db
+from app.llm.base import get_llm
 from app.models import (
     Ders, DersBelgesi, DersKaydi, Kazanim, NotKaydi, Odev, Soru, Taslak, TaslakDurumu, Teslim,
 )
 from app.rag.store import depo
-from app.schemas.ders import BelgeOut, DersOut, KazanimIn, KazanimOut
+from app.schemas.ders import BelgeOut, DersIn, DersOut, KazanimIn, KazanimOut, TopluKazanimIn
 from app.services import denetim, erisim
 from app.services.belge_servisi import MAX_BOYUT, BelgeHatasi, belge_sil, pdf_yukle
+from app.services.kaynakli_yanit import kaynakli_yanit_uret
 
 router = APIRouter(tags=["dersler ve belgeler"])
 
@@ -73,6 +80,19 @@ def dersler(aktor: Aktor = Depends(aktif_kullanici), db: Session = Depends(get_d
     return []
 
 
+@router.post("/dersler", response_model=DersOut, status_code=201)
+def ders_olustur(
+    veri: DersIn,
+    aktor: Aktor = Depends(yetki_gerekli(Yetki.ODEV_OLUSTUR)),
+    db: Session = Depends(get_db),
+):
+    ders = Ders(ad=veri.ad.strip(), sinif=veri.sinif, ogretmen_id=aktor.kullanici_id)
+    db.add(ders)
+    db.commit()
+    denetim.kaydet(db, "ders_olustur", aktor.rol, aktor.kullanici_id, hedef=f"ders:{ders.id}")
+    return ders
+
+
 @router.get("/dersler/{ders_id}/kazanimlar", response_model=list[KazanimOut])
 def kazanimlar(ders_id: int, aktor: Aktor = Depends(aktif_kullanici), db: Session = Depends(get_db)):
     erisim.ders_uyesi(db, aktor, ders_id)
@@ -91,6 +111,56 @@ def kazanim_ekle(
     return k
 
 
+_KAZANIM_SATIR_RE = re.compile(r"^([A-Za-zÇĞİÖŞÜçğıöşü0-9._-]{2,35})\s*(?:\||:|—|–|\s-\s)\s*(.+)$")
+
+
+@router.post("/dersler/{ders_id}/kazanimlar/toplu", status_code=201)
+def kazanim_toplu_ekle(
+    ders_id: int,
+    veri: TopluKazanimIn,
+    aktor: Aktor = Depends(yetki_gerekli(Yetki.SORU_TASLAGI_OLUSTUR)),
+    db: Session = Depends(get_db),
+):
+    """Yıllık plandan çok satırlı kazanım listesini topluca içe alır (rapor §4, §6)."""
+    ders = erisim.ders_ogretmeni(db, aktor, ders_id)
+    mevcut_metinler = {
+        k.kazanim_metni.strip().lower()
+        for k in db.query(Kazanim).filter_by(ders_id=ders_id).all()
+    }
+    eklenen: list[Kazanim] = []
+    atlanan = 0
+    for ham in veri.satirlar_metni.splitlines():
+        satir = re.sub(r"^\s*(?:[-•*]|\d+[.)])\s*", "", ham).strip()
+        if len(satir) < 5:
+            continue
+        eslesme = _KAZANIM_SATIR_RE.match(satir)
+        if eslesme:
+            kod, metin = eslesme.group(1).strip(), eslesme.group(2).strip()
+        else:
+            kod, metin = "", satir
+        if len(metin) < 5 or metin.lower() in mevcut_metinler:
+            atlanan += 1
+            continue
+        mevcut_metinler.add(metin.lower())
+        yeni = Kazanim(ders_id=ders_id, sinif=ders.sinif, kod=kod[:40], kazanim_metni=metin)
+        db.add(yeni)
+        eklenen.append(yeni)
+    if not eklenen and atlanan == 0:
+        raise HTTPException(422, "Geçerli kazanım satırı bulunamadı (en az 5 karakterli satırlar girin).")
+    db.commit()
+    for y in eklenen:
+        db.refresh(y)
+    denetim.kaydet(
+        db, "kazanim_toplu_ekle", aktor.rol, aktor.kullanici_id, hedef=f"ders:{ders_id}",
+        ayrinti={"eklenen": len(eklenen), "atlanan": atlanan},
+    )
+    return {
+        "eklenen_sayisi": len(eklenen),
+        "atlanan_sayisi": atlanan,
+        "eklenen": [KazanimOut.model_validate(k).model_dump() for k in eklenen],
+    }
+
+
 @router.get("/dersler/{ders_id}/belgeler", response_model=list[BelgeOut])
 def belgeler(
     ders_id: int, aktor: Aktor = Depends(yetki_gerekli(Yetki.BELGE_YUKLE)), db: Session = Depends(get_db)
@@ -106,6 +176,7 @@ async def belge_yukle(
     request: Request,
     dosya: UploadFile = File(...),
     kaynak_haklari: str = Form(...),
+    materyal_turu: str = Form("ders_notu"),
     aktor: Aktor = Depends(yetki_gerekli(Yetki.BELGE_YUKLE)),
     db: Session = Depends(get_db),
 ):
@@ -119,15 +190,18 @@ async def belge_yukle(
             request.state.denetlendi = True
             raise HTTPException(413, "Dosya 25 MB sınırını aşıyor.")
     try:
-        belge = pdf_yukle(db, ders, dosya.filename or "belge.pdf", bytes(parcalar),
-                          kaynak_haklari, aktor.kullanici_id)
+        belge = pdf_yukle(
+            db, ders, dosya.filename or "belge.pdf", bytes(parcalar),
+            kaynak_haklari, aktor.kullanici_id, materyal_turu=materyal_turu,
+        )
     except BelgeHatasi as e:
         denetim.kaydet(db, "belge_yukle", aktor.rol, aktor.kullanici_id, hedef=f"ders:{ders_id}",
                        sonuc="reddedildi", ayrinti={"neden": str(e)})
         request.state.denetlendi = True
         raise HTTPException(e.kod, str(e)) from e
     denetim.kaydet(db, "belge_yukle", aktor.rol, aktor.kullanici_id, hedef=f"belge:{belge.id}",
-                   kaynak_surumu=f"{belge.dosya_adi} v{belge.surum}")
+                   kaynak_surumu=f"{belge.dosya_adi} v{belge.surum}",
+                   ayrinti={"materyal_turu": belge.materyal_turu})
     return belge
 
 
@@ -157,3 +231,39 @@ def ara(
         "yeterli": bool(bulgular) and bulgular[0].kapsam >= settings.rag_min_kapsam,
         "bulgular": [b.__dict__ for b in bulgular],
     }
+
+
+class KaynakliYanitIn(BaseModel):
+    soru: str = Field(min_length=4, max_length=600)
+
+
+@router.post("/dersler/{ders_id}/kaynakli-yanit")
+def kaynakli_yanit(
+    ders_id: int,
+    istek: KaynakliYanitIn,
+    aktor: Aktor = Depends(yetki_gerekli(Yetki.SORU_TASLAGI_OLUSTUR)),
+    db: Session = Depends(get_db),
+):
+    """Müfredat sorusuna yalnız yüklü ders belgelerinden sayfa atıflı yanıt üretir (rapor §10 çıktı 4)."""
+    erisim.ders_ogretmeni(db, aktor, ders_id)
+    llm_hiz_siniri.kontrol_ve_kaydet(f"u:{aktor.kullanici_id}", settings.llm_rate_limit_dakika)
+    llm = get_llm()
+    try:
+        sonuc = kaynakli_yanit_uret(llm, depo(db).ara, ders_id, istek.soru.strip())
+    except AjanHatasi as e:
+        denetim.kaydet(
+            db, "kaynakli_yanit", aktor.rol, aktor.kullanici_id,
+            hedef=f"ders:{ders_id}", sonuc="reddedildi", ayrinti={"neden": str(e)},
+        )
+        raise HTTPException(502, str(e)) from e
+
+    k = sonuc.get("kaynak")
+    kaynak_surumu = f"{k['dosya_adi']} v{k['surum']} s.{k['sayfa']}" if k else ""
+    denetim.kaydet(
+        db, "kaynakli_yanit", aktor.rol, aktor.kullanici_id,
+        hedef=f"ders:{ders_id}",
+        kaynak_surumu=kaynak_surumu,
+        onay="yanitsiz" if sonuc["yanitsiz"] else "kaynakli",
+        ayrinti={"llm_cagri": sonuc["llm_cagri"], "model": sonuc["model"], "sadakat": sonuc["sadakat_gostergesi"]},
+    )
+    return sonuc

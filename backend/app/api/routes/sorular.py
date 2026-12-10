@@ -1,4 +1,7 @@
-"""Soru taslağı üretimi ve yayımlanmış soru havuzu (rapor §5a, §7 aşama 3)."""
+"""Soru taslağı üretimi ve RAG destekli sürümlü soru havuzu (rapor §4, §5a, §7 aşama 3, §10 çıktı 1)."""
+from collections import Counter
+import math
+
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
@@ -12,13 +15,74 @@ from app.core.roles import Yetki
 from app.db.session import get_db
 from app.llm.base import get_llm
 from app.models import Kazanim, Soru, Taslak, TaslakDurumu
-from app.rag.metin import normalize
+from app.rag.metin import normalize, tokenler
 from app.rag.store import depo
 from app.schemas.ders import SoruIstegi, SoruOut
 from app.schemas.taslak import TaslakOut
 from app.services import denetim, erisim
 
 router = APIRouter(tags=["sorular"])
+
+
+def _havuz_benzerlik_kontrolu(db: Session, ders_id: int, sorular: list[dict]) -> list[str]:
+    """Yeni üretilen soru taslaklarını onaylı soru havuzuyla karşılaştırıp mükerrer uyarısı üretir."""
+    mevcutlar = db.query(Soru).filter_by(ders_id=ders_id, aktif=True).all()
+    if not mevcutlar:
+        return []
+    mevcut_kokler = [(m, set(tokenler(m.metin))) for m in mevcutlar]
+    uyarilar: list[str] = []
+    for i, s in enumerate(sorular, start=1):
+        aday_kok = set(tokenler(s.get("soru", "")))
+        if len(aday_kok) < 3:
+            continue
+        en_iyi_oran, en_iyi_soru = 0.0, None
+        for m, m_kok in mevcut_kokler:
+            if not m_kok:
+                continue
+            birlesim = len(aday_kok | m_kok) or 1
+            oran = len(aday_kok & m_kok) / birlesim
+            if oran > en_iyi_oran:
+                en_iyi_oran, en_iyi_soru = oran, m
+        if en_iyi_soru and en_iyi_oran >= 0.65:
+            yuzde = int(round(en_iyi_oran * 100))
+            not_metni = (
+                f"{i}. soru havuzdaki onaylı #{en_iyi_soru.id} (v{en_iyi_soru.surum}) sorusuyla "
+                f"%{yuzde} benzerlik gösteriyor; mükerrer olmaması için inceleyin."
+            )
+            s.setdefault("uyarilar", []).append(not_metni)
+            uyarilar.append(not_metni)
+    return uyarilar
+
+
+def _soru_bm25_sirala(sorular: list[Soru], sorgu: str) -> list[Soru]:
+    """Soru havuzu üzerinde Türkçe kök tabanlı BM25 sıralaması (rapor §4: soru havuzuna RAG destekli erişim)."""
+    sorgu_tok = tokenler(sorgu)
+    if not sorgu_tok or not sorular:
+        return []
+    belgeler = [
+        Counter(tokenler(f"{s.metin} {' '.join(s.secenekler or [])} {s.cevap}"))
+        for s in sorular
+    ]
+    n = len(belgeler)
+    ort_uzunluk = sum(sum(b.values()) for b in belgeler) / n or 1
+    df = Counter(t for b in belgeler for t in set(b))
+    k1, b_ = 1.5, 0.75
+    puanli: list[tuple[float, Soru]] = []
+    alt_sorgu = normalize(sorgu)
+    for soru, tf in zip(sorular, belgeler):
+        uzunluk = sum(tf.values())
+        skor = 0.0
+        for t in sorgu_tok:
+            if t not in tf:
+                continue
+            idf = math.log(1 + (n - df[t] + 0.5) / (df[t] + 0.5))
+            skor += idf * tf[t] * (k1 + 1) / (tf[t] + k1 * (1 - b_ + b_ * uzunluk / ort_uzunluk))
+        if skor == 0.0 and alt_sorgu and alt_sorgu in normalize(f"{soru.metin} {soru.cevap}"):
+            skor = 0.01
+        if skor > 0:
+            puanli.append((skor, soru))
+    puanli.sort(key=lambda x: (x[0], x[1].id), reverse=True)
+    return [s for _, s in puanli]
 
 
 @router.post("/dersler/{ders_id}/soru-taslagi", response_model=TaslakOut, status_code=201)
@@ -45,7 +109,12 @@ def soru_taslagi(
                  olusturan_id=aktor.kullanici_id)
     try:
         sonuc = ajan.calistir(girdi)
-        uyarilar = ([ajan.yedek_uyarisi] if ajan.yedek_uyarisi else []) + list(sonuc.uyarilar)
+        benzer_uyarilari = _havuz_benzerlik_kontrolu(db, ders_id, sonuc.taslak.get("sorular", []))
+        uyarilar = (
+            ([ajan.yedek_uyarisi] if ajan.yedek_uyarisi else [])
+            + list(sonuc.uyarilar)
+            + benzer_uyarilari
+        )
         taslak = Taslak(**{**ortak, "model": llm.name}, taslak_metni=sonuc.taslak, kaynaklar=sonuc.kaynaklar,
                         uyarilar=uyarilar, belirsiz=sonuc.belirsiz or bool(ajan.yedek_uyarisi),
                         durum=TaslakDurumu.ONAY_BEKLIYOR)
@@ -67,13 +136,21 @@ def soru_taslagi(
 
 
 @router.get("/dersler/{ders_id}/sorular", response_model=list[SoruOut])
-def soru_havuzu(ders_id: int, arsiv: bool = False, aktor: Aktor = Depends(aktif_kullanici),
-                db: Session = Depends(get_db)):
+def soru_havuzu(
+    ders_id: int,
+    arsiv: bool = False,
+    q: str = "",
+    aktor: Aktor = Depends(aktif_kullanici),
+    db: Session = Depends(get_db),
+):
     erisim.ders_ogretmeni(db, aktor, ders_id)
-    q = db.query(Soru).filter_by(ders_id=ders_id)
+    sorgu_q = db.query(Soru).filter_by(ders_id=ders_id)
     if not arsiv:
-        q = q.filter(Soru.aktif.is_(True))
-    return q.order_by(Soru.id.desc()).all()
+        sorgu_q = sorgu_q.filter(Soru.aktif.is_(True))
+    liste = sorgu_q.order_by(Soru.id.desc()).all()
+    if q.strip():
+        return _soru_bm25_sirala(liste, q.strip())
+    return liste
 
 
 class SoruGuncelle(BaseModel):
@@ -131,3 +208,45 @@ def soru_surumleri(soru_id: int, aktor: Aktor = Depends(yetki_gerekli(Yetki.SORU
                    db: Session = Depends(get_db)):
     soru = _ogretmen_sorusu(db, aktor, soru_id)
     return db.query(Soru).filter(Soru.kok_id == (soru.kok_id or soru.id)).order_by(Soru.surum).all()
+
+
+@router.post("/sorular/{soru_id}/geri-al", response_model=SoruOut, status_code=201)
+def soru_surum_geri_al(
+    soru_id: int,
+    aktor: Aktor = Depends(yetki_gerekli(Yetki.SORU_YAYIMLA)),
+    db: Session = Depends(get_db),
+):
+    """Arşivlenmiş bir soru sürümünü yeni aktif sürüm olarak geri yükler (rapor §6: geri alma izi)."""
+    hedef = _ogretmen_sorusu(db, aktor, soru_id)
+    if hedef.aktif:
+        raise HTTPException(409, "Bu sürüm zaten aktif")
+    kok = hedef.kok_id or hedef.id
+    tum_surumler = db.query(Soru).filter(Soru.kok_id == kok).order_by(Soru.surum.desc()).all()
+    en_son_surum = tum_surumler[0].surum if tum_surumler else hedef.surum
+    for s in tum_surumler:
+        if s.aktif:
+            s.aktif = False
+    yeni = Soru(
+        ders_id=hedef.ders_id,
+        kazanim_id=hedef.kazanim_id,
+        taslak_id=hedef.taslak_id,
+        soru_turu=hedef.soru_turu,
+        zorluk=hedef.zorluk,
+        metin=hedef.metin,
+        secenekler=hedef.secenekler,
+        cevap=hedef.cevap,
+        kaynak=hedef.kaynak,
+        yayimlayan_id=aktor.kullanici_id,
+        kok_id=kok,
+        surum=en_son_surum + 1,
+        onceki_id=hedef.id,
+        aktif=True,
+        degisiklik_notu=f"v{hedef.surum} sürümünden geri yüklendi",
+    )
+    db.add(yeni)
+    db.commit()
+    denetim.kaydet(
+        db, "soru_geri_al", aktor.rol, aktor.kullanici_id, hedef=f"soru:{yeni.id}",
+        kaynak_surumu=f"v{hedef.surum}->v{yeni.surum}", ayrinti={"kaynak_soru_id": hedef.id},
+    )
+    return yeni

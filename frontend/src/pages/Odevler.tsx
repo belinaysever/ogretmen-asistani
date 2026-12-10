@@ -32,8 +32,9 @@ function KesinlestirFormu({ t, yenile }: { t: TeslimSatiri; yenile: () => void }
   );
 }
 
-function Teslimler({ odevId, onayaGit }: { odevId: number; onayaGit: () => void }) {
+function Teslimler({ odevId, onayaGit, kaliteYenile }: { odevId: number; onayaGit: () => void; kaliteYenile: () => void }) {
   const { veri, hata, yukle } = useVeri(() => api.teslimler(odevId), [odevId]);
+  const yenileHepsi = () => { yukle(); kaliteYenile(); };
   const islem = useIslem();
   return (
     <>
@@ -55,16 +56,16 @@ function Teslimler({ odevId, onayaGit }: { odevId: number; onayaGit: () => void 
                   <button className="ikincil" onClick={onayaGit}>İncele →</button>}
                 {!t.not && (t.taslak.durum === "reddedildi" || t.taslak.belirsiz) && (
                   <button className="ikincil" disabled={islem.mesgul}
-                    onClick={() => islem.calistir(async () => { await api.degerlendir(t.id); yukle(); })}>
+                    onClick={() => islem.calistir(async () => { await api.degerlendir(t.id); yenileHepsi(); })}>
                     Yeniden değerlendir
                   </button>
                 )}</>
             ) : (
-              <button disabled={islem.mesgul} onClick={() => islem.calistir(async () => { await api.degerlendir(t.id); yukle(); })}>
+              <button disabled={islem.mesgul} onClick={() => islem.calistir(async () => { await api.degerlendir(t.id); yenileHepsi(); })}>
                 Rubrikle değerlendirme taslağı üret</button>
             )}
           </div>
-          <KesinlestirFormu t={t} yenile={yukle} />
+          <KesinlestirFormu t={t} yenile={yenileHepsi} />
         </article>
       ))}
     </>
@@ -109,6 +110,15 @@ function YeniOdev({ dersId, bitti }: { dersId: number; bitti: () => void }) {
       <div className="form">
         <h3>Yeni rubrik</h3>
         <input placeholder="Rubrik adı" value={rubrik.ad} onChange={(e) => setRubrik({ ...rubrik, ad: e.target.value })} />
+        {(() => {
+          const toplamAgirlik = Math.round(rubrik.olcutler.reduce((acc, x) => acc + (Number(x.agirlik) || 0), 0) * 100) / 100;
+          const standart = Math.abs(toplamAgirlik - 1) <= 0.02 || Math.abs(toplamAgirlik - 100) <= 0.5;
+          return (
+            <small className={standart ? "basari" : "uyari-metin"}>
+              Ölçüt ağırlıkları toplamı: <b>{toplamAgirlik}</b> {standart ? "(standart 1.0 veya 100 ile uyumlu ✓)" : "(1.0 veya 100 olması önerilir)"}
+            </small>
+          );
+        })()}
         {rubrik.olcutler.map((o, i) => (
           <div key={i} className="kart">
             <div className="satir">
@@ -143,14 +153,41 @@ function YeniOdev({ dersId, bitti }: { dersId: number; bitti: () => void }) {
 
 export default function Odevler({ dersId, onayaGit }: { dersId: number; onayaGit: () => void }) {
   const { veri: odevler, hata, yukle } = useVeri(() => api.odevler(dersId), [dersId]);
+  const { veri: kalite, yukle: kaliteYukle } = useVeri(() => api.veriKalitesi(dersId), [dersId]);
   const [secili, setSecili] = useState<number | null>(null);
   const [yeni, setYeni] = useState(false);
+  const [kaliteAcik, setKaliteAcik] = useState(false);
   const odevId = secili ?? odevler?.[0]?.id ?? null;
   return (
     <>
-      <Bolum baslik="Ödevler" sag={<button className="ikincil" onClick={() => setYeni(!yeni)}>{yeni ? "Kapat" : "+ Yeni ödev / rubrik"}</button>}>
+      <Bolum baslik="Ödevler ve Rubrik Yönetimi" sag={<button className="ikincil" onClick={() => setYeni(!yeni)}>{yeni ? "Kapat" : "+ Yeni ödev / rubrik"}</button>}>
         <Hata mesaj={hata} />
-        {yeni && <YeniOdev dersId={dersId} bitti={() => { setYeni(false); yukle(); }} />}
+        {kalite && (
+          <div className={`veri-kalite-cubugu ${kalite.toplam_uyari === 0 ? "temiz" : ""}`}>
+            <div className="satir" style={{ justifyContent: "space-between" }}>
+              <span>
+                <b>Rubrik ve Not Veri Tutarlılığı:</b>{" "}
+                {kalite.toplam_uyari === 0
+                  ? "Eksik veya tutarsız rubrik/not kaydı bulunmuyor."
+                  : `${kalite.rubrik_uyarilari.length} rubrik uyarısı · ${kalite.eksik_not_teslimler.length} kesinleşmemiş teslim · ${kalite.puan_sapmalari.length} yüksek puan farkı`}
+              </span>
+              {kalite.toplam_uyari > 0 && (
+                <button className="ikincil kucuk" onClick={() => setKaliteAcik(!kaliteAcik)}>
+                  {kaliteAcik ? "Gizle" : "Ayrıntıları Gör"}
+                </button>
+              )}
+            </div>
+            {kaliteAcik && kalite.toplam_uyari > 0 && (
+              <ul style={{ margin: "8px 0 0", paddingLeft: 18 }}>
+                {kalite.rubrik_uyarilari.map((u, i) => <li key={`r-${i}`}>{u.mesaj}</li>)}
+                {kalite.odev_eksikleri.map((u, i) => <li key={`o-${i}`}>{u.mesaj}</li>)}
+                {kalite.puan_sapmalari.map((u, i) => <li key={`s-${i}`}>{u.mesaj}</li>)}
+                {kalite.eksik_not_teslimler.slice(0, 8).map((u) => <li key={`t-${u.teslim_id}`}>{u.mesaj}</li>)}
+              </ul>
+            )}
+          </div>
+        )}
+        {yeni && <YeniOdev dersId={dersId} bitti={() => { setYeni(false); yukle(); kaliteYukle(); }} />}
         <div className="sekmeler">
           {odevler?.map((o) => (
             <button key={o.id} className={o.id === odevId ? "aktif" : ""} onClick={() => setSecili(o.id)}>{o.baslik}</button>
@@ -158,7 +195,7 @@ export default function Odevler({ dersId, onayaGit }: { dersId: number; onayaGit
         </div>
         {odevler?.length === 0 && <p>Bu derste ödev yok.</p>}
       </Bolum>
-      {odevId && <Bolum baslik="Teslimler"><Teslimler odevId={odevId} onayaGit={onayaGit} /></Bolum>}
+      {odevId && <Bolum baslik="Teslimler"><Teslimler odevId={odevId} onayaGit={onayaGit} kaliteYenile={kaliteYukle} /></Bolum>}
     </>
   );
 }

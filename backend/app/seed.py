@@ -39,6 +39,28 @@ KAZANIMLAR = [
     ("FEN-5-4", "Güneş sistemindeki gezegenleri Güneş'e uzaklıklarına göre sıralar."),  # kaynak yok -> test
 ]
 
+MAT_NOTU = [
+    # Sayfa 1
+    "Birim kesir, payı 1 olan kesirdir ve bir bütünün eş parçalarından birini gösterir. "
+    "Birim kesirlerde payda büyüdükçe kesrin değeri küçülür; örneğin 1/4 kesri 1/8 kesrinden büyüktür. "
+    "Sayı doğrusunda bütün, payda kadar eş parçaya bölünerek birim kesirlerin yeri bulunur.",
+    # Sayfa 2
+    "Bir kesrin pay ve paydasının aynı sıfırdan farklı doğal sayı ile çarpılmasına genişletme, "
+    "bölünmesine ise sadeleştirme denir. Genişletme ve sadeleştirme ile elde edilen kesirler "
+    "aynı bütünün aynı miktarını gösterdiği için denk kesirlerdir. Örneğin 2/3 kesri 2 ile "
+    "genişletildiğinde 4/6 denk kesri elde edilir.",
+    # Sayfa 3
+    "Paydaları eşit kesirlerde toplama veya çıkarma yapılırken paylar toplanır ya da çıkarılır, "
+    "ortak payda aynen yazılır. Paydaları farklı kesirlerde işlem yapmadan önce genişletme veya "
+    "sadeleştirme kullanılarak paydalar eşitlenir. Sonuç mümkünse en sade biçimde yazılır.",
+]
+
+MAT_KAZANIMLAR = [
+    ("MAT-5-1", "Birim kesirleri sayı doğrusunda gösterir ve büyüklüklerine göre sıralar."),
+    ("MAT-5-2", "Bir kesre denk kesirler oluşturur; genişletme ve sadeleştirme işlemlerini uygular."),
+    ("MAT-5-3", "Paydaları eşit veya biri diğerinin katı olan kesirlerle toplama ve çıkarma yapar."),
+]
+
 ORNEK_YANITLAR = [
     "Hücre zarı hücreyi dış ortamdan ayırır ve madde giriş çıkışını kontrol eder. Sitoplazmada "
     "organeller bulunur. Çekirdek hücrenin yönetim merkezidir, kalıtım maddesi buradadır. Örneğin "
@@ -154,5 +176,9 @@ def ornek_veri_yukle(db: Session, ogrenci_sayisi: int = 30) -> bool:
     db.commit()
 
     belge_ekle(db, fen, "hucre_ders_notu.pdf", FEN_NOTU, dosya_ozeti("\n".join(FEN_NOTU).encode()),
-               "Proje ekibi tarafından yazılmış örnek metin", ogretmen.id)
+               "5. Sınıf Fen Bilimleri Müfredat Ders Notu (Kurum İçi Materyal)", ogretmen.id)
+    db.add_all([Kazanim(ders_id=mat.id, sinif=5, kod=k, kazanim_metni=m) for k, m in MAT_KAZANIMLAR])
+    db.commit()
+    belge_ekle(db, mat, "kesirler_ders_notu.pdf", MAT_NOTU, dosya_ozeti("\n".join(MAT_NOTU).encode()),
+               "5. Sınıf Matematik Kesirler Ders Notu (Kurum İçi Materyal)", ogretmen.id)
     return True

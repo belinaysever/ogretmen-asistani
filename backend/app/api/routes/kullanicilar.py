@@ -8,7 +8,7 @@ from sqlalchemy.orm import Session
 
 from app.api.deps import Aktor, aktif_kullanici
 from app.core.config import settings
-from app.core.guvenlik import sifre_dogrula, token_uret
+from app.core.guvenlik import sifre_dogrula, sifre_hashle, token_uret
 from app.core.roles import ROL_YETKILERI, Rol
 from app.db.session import get_db
 from app.models import Kullanici
@@ -93,3 +93,27 @@ def demo_hesaplar(db: Session = Depends(get_db)):
 @router.get("/ben")
 def ben(aktor: Aktor = Depends(aktif_kullanici), db: Session = Depends(get_db)):
     return _ben(db.get(Kullanici, aktor.kullanici_id))
+
+
+class SifreDegistirIn(BaseModel):
+    mevcut_sifre: str = Field(min_length=1, max_length=200)
+    yeni_sifre: str = Field(min_length=6, max_length=200)
+
+
+@router.post("/ben/sifre")
+def sifre_degistir(
+    veri: SifreDegistirIn,
+    request: Request,
+    aktor: Aktor = Depends(aktif_kullanici),
+    db: Session = Depends(get_db),
+):
+    k = db.get(Kullanici, aktor.kullanici_id)
+    if not sifre_dogrula(veri.mevcut_sifre, k.sifre_hash):
+        denetim.kaydet(db, "sifre_degistir", aktor.rol, aktor.kullanici_id,
+                       sonuc="reddedildi", ayrinti={"neden": "mevcut şifre hatalı"})
+        request.state.denetlendi = True
+        raise HTTPException(401, "Mevcut şifreniz hatalı.")
+    k.sifre_hash = sifre_hashle(veri.yeni_sifre)
+    db.commit()
+    denetim.kaydet(db, "sifre_degistir", aktor.rol, aktor.kullanici_id)
+    return {"durum": "guncellendi"}

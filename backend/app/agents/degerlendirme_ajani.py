@@ -8,6 +8,11 @@ from pydantic import BaseModel
 from app.agents.base import Ajan, AjanSonucu
 from app.core.roles import Yetki
 from app.rag.metin import icerir_mi, normalize
+from app.services.pedagoji import (
+    duzey_uygunlugu_denetle,
+    onyargi_ve_etiket_denetle,
+    rubrik_sapmasi_denetle,
+)
 
 SYSTEM = """Sen bir öğretmen asistanısın ve yalnızca DEĞERLENDİRME TASLAĞI hazırlarsın.
 Öğrenci yanıtını verilen rubriğin HER ölçütü için ayrı ayrı değerlendir.
@@ -84,6 +89,17 @@ class DegerlendirmeAjani(Ajan):
         for fazla in gelen.values():
             uyarilar.append(f"Rubrikte olmayan '{fazla.olcut}' ölçütü yok sayıldı.")
 
+        sinif = int(girdi.get("sinif") or 5)
+        tum_geri_bildirim = " ".join(
+            [cikti.genel_geri_bildirim] + [o["gerekce"] for o in olcutler if o.get("gerekce")]
+        )
+        pedagoji_uyarilari = (
+            onyargi_ve_etiket_denetle(tum_geri_bildirim)
+            + duzey_uygunlugu_denetle(cikti.genel_geri_bildirim, sinif=sinif)
+            + rubrik_sapmasi_denetle(olcutler)
+        )
+        uyarilar.extend(pedagoji_uyarilari)
+
         uyarilar.append("Puanlar öneridir; nihai not öğretmenin ayrı onayıyla kesinleşir.")
         return AjanSonucu(
             taslak={
@@ -92,5 +108,5 @@ class DegerlendirmeAjani(Ajan):
                 "genel_geri_bildirim": cikti.genel_geri_bildirim,
             },
             uyarilar=uyarilar,
-            belirsiz=any(o["belirsiz"] for o in olcutler),
+            belirsiz=any(o["belirsiz"] for o in olcutler) or bool(pedagoji_uyarilari),
         )

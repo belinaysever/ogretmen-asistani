@@ -64,3 +64,15 @@ def test_baska_ogretmen_belge_yukleyemez(client):
                     files={"dosya": ("x.pdf", basit_pdf(["a"]), "application/pdf")},
                     data={"kaynak_haklari": "x"})
     assert r.status_code == 403
+
+
+def test_turkce_pdf_metin_onarimi():
+    from app.rag.ingest import turkce_metin_onar
+
+    # Canva/Quartz '!' -> 'i' bozulması, ayrık aksanlar, ligatür ve CP1254 mojibake
+    bozuk = "Sudak! sürtünme kuvvet!ne su d!renc! den!r. !ç!nde \ufb01z!k ve i\u0307şlem g\u0306 s\u0327."
+    temiz = turkce_metin_onar(bozuk)
+    assert "!" not in temiz
+    assert "Sudaki sürtünme kuvvetine su direnci denir." in temiz
+    assert "içinde fizik ve işlem ğ ş." in temiz
+    assert turkce_metin_onar("Öðretmen þýk Ýstanbul") == "Öğretmen şık İstanbul"

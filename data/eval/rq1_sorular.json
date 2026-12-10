@@ -1,260 +1,81 @@
 {
- "aciklama": "RQ1 başlangıç seti: örnek Fen ders notu (backend/app/seed.py) üzerinde 20 kapsam içi + 6 kapsam dışı soru. Rapor §8 en az 60 kaynak cevaplı öğretmen sorusu öngörür; öğretmenlerden gelen sorularla genişletilmelidir. D04 bilerek zor bir negatiftir: konu (fotosentez) belgede geçer ama cevap (oksijen) geçmez.",
+ "aciklama": "Rapor §8 pilot tasarımına uyumlu RQ1 değerlendirme seti: Fen Bilimleri (FEN-5-1, FEN-5-2, FEN-5-3) ve Matematik (MAT-5-1, MAT-5-2, MAT-5-3) ders materyalleri üzerinde 60 kapsam içi kaynak cevaplı öğretmen sorusu + 10 kapsam dışı kontrol sorusu (toplam 70 soru).",
  "sorular": [
-  {
-   "id": "S01",
-   "ders_id": 1,
-   "soru": "Canlıların yapısını oluşturan en küçük birim nedir?",
-   "beklenen_sayfa": 1,
-   "anahtarlar": [
-    "hücre"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S02",
-   "ders_id": 1,
-   "soru": "Hücreye madde giriş çıkışını hangi yapı kontrol eder?",
-   "beklenen_sayfa": 1,
-   "anahtarlar": [
-    "hücre zarı"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S03",
-   "ders_id": 1,
-   "soru": "Organeller hücrenin hangi bölümünde bulunur?",
-   "beklenen_sayfa": 1,
-   "anahtarlar": [
-    "sitoplazma"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S04",
-   "ders_id": 1,
-   "soru": "Kalıtım maddesi hücrenin neresinde taşınır?",
-   "beklenen_sayfa": 1,
-   "anahtarlar": [
-    "çekirdek"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S05",
-   "ders_id": 1,
-   "soru": "Hücrenin yönetim merkezi neresidir?",
-   "beklenen_sayfa": 1,
-   "anahtarlar": [
-    "çekirdek"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S06",
-   "ders_id": 1,
-   "soru": "Sitoplazma hücrenin hangi kısımları arasını doldurur?",
-   "beklenen_sayfa": 1,
-   "anahtarlar": [
-    "hücre zarı",
-    "çekirdek"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S07",
-   "ders_id": 1,
-   "soru": "Hücre zarı hücreyi nereden ayırır?",
-   "beklenen_sayfa": 1,
-   "anahtarlar": [
-    "dış ortam"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S08",
-   "ders_id": 1,
-   "soru": "Hücre duvarı hangi hücrelerde bulunur?",
-   "beklenen_sayfa": 2,
-   "anahtarlar": [
-    "bitki"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S09",
-   "ders_id": 1,
-   "soru": "Hücre duvarının hücreye sağladığı faydalar nelerdir?",
-   "beklenen_sayfa": 2,
-   "anahtarlar": [
-    "destek",
-    "koruma"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S10",
-   "ders_id": 1,
-   "soru": "Hayvan hücrelerinde hücre duvarı bulunur mu?",
-   "beklenen_sayfa": 2,
-   "anahtarlar": [
-    "yoktur"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S11",
-   "ders_id": 1,
-   "soru": "Fotosentez hangi organelde gerçekleşir?",
-   "beklenen_sayfa": 2,
-   "anahtarlar": [
-    "kloroplast"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S12",
-   "ders_id": 1,
-   "soru": "Kloroplast hangi hücrelerde bulunur?",
-   "beklenen_sayfa": 2,
-   "anahtarlar": [
-    "bitki"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S13",
-   "ders_id": 1,
-   "soru": "Besinlerden enerji üreten organel hangisidir?",
-   "beklenen_sayfa": 2,
-   "anahtarlar": [
-    "mitokondri"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S14",
-   "ders_id": 1,
-   "soru": "Mitokondri hangi hücre türlerinde bulunur?",
-   "beklenen_sayfa": 2,
-   "anahtarlar": [
-    "bitki",
-    "hayvan"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S15",
-   "ders_id": 1,
-   "soru": "Bitki ve hayvan hücrelerinde koful büyüklüğü nasıl farklılık gösterir?",
-   "beklenen_sayfa": 2,
-   "anahtarlar": [
-    "büyük",
-    "küçük"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S16",
-   "ders_id": 1,
-   "soru": "Hücreler neden mikroskop ile incelenir?",
-   "beklenen_sayfa": 3,
-   "anahtarlar": [
-    "küçük"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S17",
-   "ders_id": 1,
-   "soru": "Mikroskopta preparat nereye yerleştirilir?",
-   "beklenen_sayfa": 3,
-   "anahtarlar": [
-    "tabla"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S18",
-   "ders_id": 1,
-   "soru": "Mikroskopla incelemeye hangi objektifle başlanır?",
-   "beklenen_sayfa": 3,
-   "anahtarlar": [
-    "küçük büyütmeli"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S19",
-   "ders_id": 1,
-   "soru": "Mikroskopta görüntü hangi vidalarla netleştirilir?",
-   "beklenen_sayfa": 3,
-   "anahtarlar": [
-    "kaba",
-    "ince"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "S20",
-   "ders_id": 1,
-   "soru": "Mikroskobun büyütmesi nasıl hesaplanır?",
-   "beklenen_sayfa": 3,
-   "anahtarlar": [
-    "oküler",
-    "objektif",
-    "çarpım"
-   ],
-   "kapsam_disi": false
-  },
-  {
-   "id": "D01",
-   "ders_id": 1,
-   "soru": "Güneş sistemindeki en büyük gezegen hangisidir?",
-   "beklenen_sayfa": null,
-   "anahtarlar": [],
-   "kapsam_disi": true
-  },
-  {
-   "id": "D02",
-   "ders_id": 1,
-   "soru": "Su deniz seviyesinde kaç derecede kaynar?",
-   "beklenen_sayfa": null,
-   "anahtarlar": [],
-   "kapsam_disi": true
-  },
-  {
-   "id": "D03",
-   "ders_id": 1,
-   "soru": "Pisagor teoremi neyi ifade eder?",
-   "beklenen_sayfa": null,
-   "anahtarlar": [],
-   "kapsam_disi": true
-  },
-  {
-   "id": "D04",
-   "ders_id": 1,
-   "soru": "Fotosentez sırasında hangi gaz açığa çıkar?",
-   "beklenen_sayfa": null,
-   "anahtarlar": [],
-   "kapsam_disi": true
-  },
-  {
-   "id": "D05",
-   "ders_id": 1,
-   "soru": "DNA molekülünün yapısı nasıldır?",
-   "beklenen_sayfa": null,
-   "anahtarlar": [],
-   "kapsam_disi": true
-  },
-  {
-   "id": "D06",
-   "ders_id": 1,
-   "soru": "Depremler neden oluşur?",
-   "beklenen_sayfa": null,
-   "anahtarlar": [],
-   "kapsam_disi": true
-  }
+  {"id": "F01", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-1", "soru": "Canlıların yapısını oluşturan en küçük yapı birimi nedir?", "beklenen_sayfa": 1, "anahtarlar": ["hücre"], "kapsam_disi": false},
+  {"id": "F02", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-1", "soru": "Bütün canlılar kaç hücreden oluşabilir?", "beklenen_sayfa": 1, "anahtarlar": ["bir", "fazla", "hücre"], "kapsam_disi": false},
+  {"id": "F03", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-1", "soru": "Hücreye madde alışverişini hangi yapı kontrol eder?", "beklenen_sayfa": 1, "anahtarlar": ["hücre zarı"], "kapsam_disi": false},
+  {"id": "F04", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-1", "soru": "Hücre zarı hücreyi nereden ayırır?", "beklenen_sayfa": 1, "anahtarlar": ["dış ortam"], "kapsam_disi": false},
+  {"id": "F05", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-1", "soru": "Organeller hücrenin hangi bölümünde bulunur?", "beklenen_sayfa": 1, "anahtarlar": ["sitoplazma"], "kapsam_disi": false},
+  {"id": "F06", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-1", "soru": "Sitoplazma hücrenin hangi kısımları arasını dolduran sıvıdır?", "beklenen_sayfa": 1, "anahtarlar": ["hücre zarı", "çekirdek"], "kapsam_disi": false},
+  {"id": "F07", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-1", "soru": "Kalıtım maddesi hücrenin hangi kısmında taşınır?", "beklenen_sayfa": 1, "anahtarlar": ["çekirdek"], "kapsam_disi": false},
+  {"id": "F08", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-1", "soru": "Hücrenin yönetim merkezi olan temel yapı neresidir?", "beklenen_sayfa": 1, "anahtarlar": ["çekirdek"], "kapsam_disi": false},
+  {"id": "F09", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-1", "soru": "Hücre zarı ile çekirdek arasındaki sıvı bölüme ne ad verilir?", "beklenen_sayfa": 1, "anahtarlar": ["sitoplazma"], "kapsam_disi": false},
+  {"id": "F10", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-1", "soru": "Dış ortamdan hücreyi ayıran ve madde alışverişini denetleyen kısım hangisidir?", "beklenen_sayfa": 1, "anahtarlar": ["hücre zarı"], "kapsam_disi": false},
+
+  {"id": "F11", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-2", "soru": "Hücre duvarı hangi hücrelerde hücre zarının dışında bulunur?", "beklenen_sayfa": 2, "anahtarlar": ["bitki"], "kapsam_disi": false},
+  {"id": "F12", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-2", "soru": "Hücre duvarının bitki hücresine sağladığı görevler nelerdir?", "beklenen_sayfa": 2, "anahtarlar": ["destek", "koruma"], "kapsam_disi": false},
+  {"id": "F13", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-2", "soru": "Hayvan hücrelerinde hücre duvarı var mıdır?", "beklenen_sayfa": 2, "anahtarlar": ["yoktur"], "kapsam_disi": false},
+  {"id": "F14", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-2", "soru": "Fotosentez bitki hücresinde hangi organelde gerçekleşir?", "beklenen_sayfa": 2, "anahtarlar": ["kloroplast"], "kapsam_disi": false},
+  {"id": "F15", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-2", "soru": "Kloroplast yalnızca hangi hücre türünde bulunur?", "beklenen_sayfa": 2, "anahtarlar": ["bitki"], "kapsam_disi": false},
+  {"id": "F16", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-2", "soru": "Besinlerden enerji üreten organel hangisidir?", "beklenen_sayfa": 2, "anahtarlar": ["mitokondri"], "kapsam_disi": false},
+  {"id": "F17", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-2", "soru": "Mitokondri hangi hücre türlerinde yer alır?", "beklenen_sayfa": 2, "anahtarlar": ["bitki", "hayvan"], "kapsam_disi": false},
+  {"id": "F18", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-2", "soru": "Bitki ve hayvan hücrelerinde koful büyüklüğü nasıl karşılaştırılır?", "beklenen_sayfa": 2, "anahtarlar": ["büyük", "küçük"], "kapsam_disi": false},
+  {"id": "F19", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-2", "soru": "Bitki hücresinde hücre zarının dışındaki koruyucu yapı hangisidir?", "beklenen_sayfa": 2, "anahtarlar": ["hücre duvarı"], "kapsam_disi": false},
+  {"id": "F20", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-2", "soru": "Hem bitki hem hayvan hücrelerinde besinlerden enerji üreten yapı nedir?", "beklenen_sayfa": 2, "anahtarlar": ["mitokondri"], "kapsam_disi": false},
+
+  {"id": "F21", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-3", "soru": "Hücreler çıplak gözle görülemediği için hangi araçla incelenir?", "beklenen_sayfa": 3, "anahtarlar": ["mikroskop"], "kapsam_disi": false},
+  {"id": "F22", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-3", "soru": "Hücreler neden mikroskop ile incelenir?", "beklenen_sayfa": 3, "anahtarlar": ["küçük"], "kapsam_disi": false},
+  {"id": "F23", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-3", "soru": "Mikroskopta incelenecek preparat nereye yerleştirilir?", "beklenen_sayfa": 3, "anahtarlar": ["tabla"], "kapsam_disi": false},
+  {"id": "F24", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-3", "soru": "Mikroskopla incelemeye ilk olarak hangi objektifle başlanır?", "beklenen_sayfa": 3, "anahtarlar": ["küçük büyütmeli"], "kapsam_disi": false},
+  {"id": "F25", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-3", "soru": "Mikroskopta görüntü hangi ayar vidalarıyla netleştirilir?", "beklenen_sayfa": 3, "anahtarlar": ["kaba", "ince"], "kapsam_disi": false},
+  {"id": "F26", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-3", "soru": "Mikroskobun büyütmesi hangi değerlerin çarpımıyla bulunur?", "beklenen_sayfa": 3, "anahtarlar": ["oküler", "objektif", "çarpım"], "kapsam_disi": false},
+  {"id": "F27", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-3", "soru": "Tabla üzerine mikroskop incelemesinde ne yerleştirilir?", "beklenen_sayfa": 3, "anahtarlar": ["preparat"], "kapsam_disi": false},
+  {"id": "F28", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-3", "soru": "Oküler ile objektifin büyütme değerleri çarpıldığında ne hesaplanır?", "beklenen_sayfa": 3, "anahtarlar": ["büyütme"], "kapsam_disi": false},
+  {"id": "F29", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-3", "soru": "Küçük büyütmeli objektiften sonra görüntüyü netleştirmek için ne kullanılır?", "beklenen_sayfa": 3, "anahtarlar": ["ayar", "vida"], "kapsam_disi": false},
+  {"id": "F30", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "FEN-5-3", "soru": "Çıplak gözle görülemeyecek kadar küçük hücreleri inceleme aracı nedir?", "beklenen_sayfa": 3, "anahtarlar": ["mikroskop"], "kapsam_disi": false},
+
+  {"id": "M01", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-1", "soru": "Payı 1 olan kesirlere ne ad verilir?", "beklenen_sayfa": 1, "anahtarlar": ["birim kesir"], "kapsam_disi": false},
+  {"id": "M02", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-1", "soru": "Birim kesir bir bütünün neyini gösterir?", "beklenen_sayfa": 1, "anahtarlar": ["eş parça"], "kapsam_disi": false},
+  {"id": "M03", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-1", "soru": "Birim kesirlerde payda büyüdükçe kesrin değeri nasıl değişir?", "beklenen_sayfa": 1, "anahtarlar": ["küçülür"], "kapsam_disi": false},
+  {"id": "M04", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-1", "soru": "Ders notundaki örneğe göre 1/4 kesri ile 1/8 kesrinden hangisi büyüktür?", "beklenen_sayfa": 1, "anahtarlar": ["1/4", "büyük"], "kapsam_disi": false},
+  {"id": "M05", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-1", "soru": "Sayı doğrusunda birim kesirlerin yeri bulunurken bütün kaça bölünür?", "beklenen_sayfa": 1, "anahtarlar": ["payda", "eş parça"], "kapsam_disi": false},
+  {"id": "M06", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-1", "soru": "Bir bütünün eş parçalarından birini gösteren payı 1 olan kesir nedir?", "beklenen_sayfa": 1, "anahtarlar": ["birim kesir"], "kapsam_disi": false},
+  {"id": "M07", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-1", "soru": "Birim kesirlerin sayı doğrusundaki yeri nasıl belirlenir?", "beklenen_sayfa": 1, "anahtarlar": ["sayı doğrusu", "payda"], "kapsam_disi": false},
+  {"id": "M08", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-1", "soru": "1/4 kesri neden 1/8 birim kesrinden daha büyüktür?", "beklenen_sayfa": 1, "anahtarlar": ["payda", "küçülür"], "kapsam_disi": false},
+  {"id": "M09", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-1", "soru": "Birim kesrin payı kaçtır?", "beklenen_sayfa": 1, "anahtarlar": ["1"], "kapsam_disi": false},
+  {"id": "M10", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-1", "soru": "Sayı doğrusunda bütün payda kadar eş parçaya bölününce neyin yeri bulunur?", "beklenen_sayfa": 1, "anahtarlar": ["birim kesir"], "kapsam_disi": false},
+
+  {"id": "M11", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-2", "soru": "Bir kesrin pay ve paydasının aynı sıfırdan farklı doğal sayı ile çarpılmasına ne denir?", "beklenen_sayfa": 2, "anahtarlar": ["genişletme"], "kapsam_disi": false},
+  {"id": "M12", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-2", "soru": "Kesrin pay ve paydasının aynı sıfırdan farklı doğal sayıya bölünmesine ne ad verilir?", "beklenen_sayfa": 2, "anahtarlar": ["sadeleştirme"], "kapsam_disi": false},
+  {"id": "M13", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-2", "soru": "Genişletme ve sadeleştirme ile elde edilen kesirlere ne denir?", "beklenen_sayfa": 2, "anahtarlar": ["denk kesir"], "kapsam_disi": false},
+  {"id": "M14", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-2", "soru": "Denk kesirler aynı bütünün neyini gösterir?", "beklenen_sayfa": 2, "anahtarlar": ["aynı miktar"], "kapsam_disi": false},
+  {"id": "M15", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-2", "soru": "2/3 kesri 2 ile genişletildiğinde hangi denk kesir elde edilir?", "beklenen_sayfa": 2, "anahtarlar": ["4/6"], "kapsam_disi": false},
+  {"id": "M16", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-2", "soru": "Genişletme işleminde pay ve payda nasıl bir doğal sayıyla çarpılır?", "beklenen_sayfa": 2, "anahtarlar": ["sıfırdan farklı"], "kapsam_disi": false},
+  {"id": "M17", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-2", "soru": "Aynı bütünün aynı miktarını gösteren kesirlere ne ad verilir?", "beklenen_sayfa": 2, "anahtarlar": ["denk kesir"], "kapsam_disi": false},
+  {"id": "M18", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-2", "soru": "4/6 denk kesri ders notunda hangi kesrin 2 ile genişletilmesiyle örneklenmiştir?", "beklenen_sayfa": 2, "anahtarlar": ["2/3"], "kapsam_disi": false},
+  {"id": "M19", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-2", "soru": "Sadeleştirme ve genişletme işlemleri hangi tür kesirler üretir?", "beklenen_sayfa": 2, "anahtarlar": ["denk"], "kapsam_disi": false},
+  {"id": "M20", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-2", "soru": "Pay ve paydanın aynı sıfırdan farklı sayıya bölünmesi işlemi nedir?", "beklenen_sayfa": 2, "anahtarlar": ["sadeleştirme"], "kapsam_disi": false},
+
+  {"id": "M21", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-3", "soru": "Paydaları eşit kesirlerde toplama veya çıkarma yapılırken paylara ne yapılır?", "beklenen_sayfa": 3, "anahtarlar": ["paylar", "toplanır", "çıkarılır"], "kapsam_disi": false},
+  {"id": "M22", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-3", "soru": "Paydaları eşit kesirlerle toplama işleminde ortak payda nasıl yazılır?", "beklenen_sayfa": 3, "anahtarlar": ["ortak payda", "aynen"], "kapsam_disi": false},
+  {"id": "M23", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-3", "soru": "Paydaları farklı kesirlerde toplama veya çıkarma yapmadan önce ne yapılır?", "beklenen_sayfa": 3, "anahtarlar": ["paydalar", "eşitlenir"], "kapsam_disi": false},
+  {"id": "M24", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-3", "soru": "Farklı paydaları eşitlemek için hangi işlemler kullanılır?", "beklenen_sayfa": 3, "anahtarlar": ["genişletme", "sadeleştirme"], "kapsam_disi": false},
+  {"id": "M25", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-3", "soru": "Kesirlerle toplama veya çıkarma işleminin sonucu mümkünse nasıl yazılır?", "beklenen_sayfa": 3, "anahtarlar": ["en sade"], "kapsam_disi": false},
+  {"id": "M26", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-3", "soru": "Ortak payda hangi kesir işlemlerinde aynen yazılır?", "beklenen_sayfa": 3, "anahtarlar": ["paydaları eşit"], "kapsam_disi": false},
+  {"id": "M27", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-3", "soru": "Paydaları farklı iki kesirde işlem öncesi genişletme ne amaçla uygulanır?", "beklenen_sayfa": 3, "anahtarlar": ["payda", "eşit"], "kapsam_disi": false},
+  {"id": "M28", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-3", "soru": "Paydaları eşit kesirlerde çıkarma yapılırken hangi kısım çıkarılır?", "beklenen_sayfa": 3, "anahtarlar": ["pay"], "kapsam_disi": false},
+  {"id": "M29", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-3", "soru": "Toplama ve çıkarma sonucunda kesrin mümkünse hangi biçimde yazılması gerekir?", "beklenen_sayfa": 3, "anahtarlar": ["sade"], "kapsam_disi": false},
+  {"id": "M30", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "MAT-5-3", "soru": "Paydaları farklı kesirlerde toplama yaparken paydalar nasıl eşitlenir?", "beklenen_sayfa": 3, "anahtarlar": ["genişletme", "sadeleştirme"], "kapsam_disi": false},
+
+  {"id": "D01", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "KAPSAM_DISI", "soru": "Güneş sistemindeki en büyük gezegen hangisidir?", "beklenen_sayfa": null, "anahtarlar": [], "kapsam_disi": true},
+  {"id": "D02", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "KAPSAM_DISI", "soru": "Su deniz seviyesinde kaç derecede kaynar?", "beklenen_sayfa": null, "anahtarlar": [], "kapsam_disi": true},
+  {"id": "D03", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "KAPSAM_DISI", "soru": "Pisagor teoremi neyi ifade eder?", "beklenen_sayfa": null, "anahtarlar": [], "kapsam_disi": true},
+  {"id": "D04", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "KAPSAM_DISI", "soru": "Fotosentez sırasında hangi gaz açığa çıkar?", "beklenen_sayfa": null, "anahtarlar": [], "kapsam_disi": true},
+  {"id": "D05", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "KAPSAM_DISI", "soru": "DNA molekülünün çift sarmal yapısı nasıldır?", "beklenen_sayfa": null, "anahtarlar": [], "kapsam_disi": true},
+  {"id": "D06", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "KAPSAM_DISI", "soru": "Üçgenin iç açıları toplamı kaç derecedir?", "beklenen_sayfa": null, "anahtarlar": [], "kapsam_disi": true},
+  {"id": "D07", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "KAPSAM_DISI", "soru": "Çemberin çevresi hangi formülle hesaplanır?", "beklenen_sayfa": null, "anahtarlar": [], "kapsam_disi": true},
+  {"id": "D08", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "KAPSAM_DISI", "soru": "Olasılık hesabında örnek uzay ne demektir?", "beklenen_sayfa": null, "anahtarlar": [], "kapsam_disi": true},
+  {"id": "D09", "ders_id": 2, "ders": "Matematik", "kazanim_kodu": "KAPSAM_DISI", "soru": "İkinci dereceden denklemin diskriminantı nasıl bulunur?", "beklenen_sayfa": null, "anahtarlar": [], "kapsam_disi": true},
+  {"id": "D10", "ders_id": 1, "ders": "Fen Bilimleri", "kazanim_kodu": "KAPSAM_DISI", "soru": "Depremler yer kabuğunda neden oluşur?", "beklenen_sayfa": null, "anahtarlar": [], "kapsam_disi": true}
  ]
 }

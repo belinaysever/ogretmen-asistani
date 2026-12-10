@@ -19,6 +19,7 @@ from app.models import (
 from app.schemas.ders import KesinlestirIn, OdevIn, OdevOut, RubrikIn, RubrikOut, TeslimIn
 from app.schemas.taslak import TaslakOut
 from app.services import denetim, erisim
+from app.services.veri_kalitesi import ders_veri_kalitesi_raporu
 
 router = APIRouter(tags=["ödevler ve değerlendirme"])
 
@@ -48,6 +49,17 @@ def rubrikler(ders_id: int, aktor: Aktor = Depends(yetki_gerekli(Yetki.ODEV_OLUS
               db: Session = Depends(get_db)):
     erisim.ders_ogretmeni(db, aktor, ders_id)
     return db.query(Rubrik).filter_by(ders_id=ders_id).all()
+
+
+@router.get("/dersler/{ders_id}/veri-kalitesi")
+def veri_kalitesi(
+    ders_id: int,
+    aktor: Aktor = Depends(yetki_gerekli(Yetki.ODEV_OLUSTUR)),
+    db: Session = Depends(get_db),
+):
+    """Eksik ve tutarsız rubrik/not alanlarını raporlar (rapor §6a(v))."""
+    erisim.ders_ogretmeni(db, aktor, ders_id)
+    return ders_veri_kalitesi_raporu(db, ders_id)
 
 
 @router.post("/dersler/{ders_id}/rubrikler", response_model=RubrikOut, status_code=201)
@@ -175,11 +187,13 @@ def degerlendirme_taslagi(
     llm_hiz_siniri.kontrol_ve_kaydet(f"u:{aktor.kullanici_id}", settings.llm_rate_limit_dakika)
     rubrik = db.get(Rubrik, odev.rubrik_id)
     kazanim = db.get(Kazanim, odev.kazanim_id) if odev.kazanim_id else None
+    ders = db.get(Ders, odev.ders_id)
     llm = get_llm()
     try:
         ajan = DegerlendirmeAjani(llm)
         sonuc = ajan.calistir({
             "yanit": teslim.yanit, "odev_basligi": odev.baslik,
+            "sinif": ders.sinif if ders else 5,
             "kazanim": kazanim.kazanim_metni if kazanim else "",
             "olcutler": [{"id": o.id, "olcut": o.olcut, "agirlik": o.agirlik, "max_puan": o.max_puan,
                           "aciklama": o.aciklama} for o in rubrik.olcutler],

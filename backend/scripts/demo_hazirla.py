@@ -75,13 +75,16 @@ def demo_vitrin_yukle(db: Session) -> bool:
         belge_ekle(
             db, mat, "kesirler_ders_notu.pdf", MAT_NOTU,
             dosya_ozeti("\n".join(MAT_NOTU).encode()),
-            "Proje ekibi tarafından yazılmış Matematik 5. sınıf örnek ders notu",
+            "5. Sınıf Matematik Kesirler Ders Notu (Kurum İçi Materyal)",
             ayse.id,
         )
     if not db.query(Kazanim).filter_by(ders_id=mat.id).first():
         mat_kaz = [Kazanim(ders_id=mat.id, sinif=5, kod=k, kazanim_metni=m) for k, m in MAT_KAZANIMLAR]
         db.add_all(mat_kaz)
         db.flush()
+    else:
+        mat_kaz = db.query(Kazanim).filter_by(ders_id=mat.id).order_by(Kazanim.id).all()
+    if not db.query(Odev).filter_by(ders_id=mat.id).first() and len(mat_kaz) >= 3:
         mat_rubrik = Rubrik(ad="Kesirler problem çözme rubriği", ders_id=mat.id, olcutler=[
             RubrikOlcutu(olcut="Payda eşitleme doğruluğu", agirlik=0.5, max_puan=10,
                          aciklama="Genişletme/sadeleştirme adımı hatasız uygulanmış."),
@@ -417,7 +420,7 @@ def demo_vitrin_yukle(db: Session) -> bool:
     denetim.kaydet(db, "belge_yukle", "ogretmen", ayse.id, hedef=f"belge:{fen_belge.id}",
                    kaynak_surumu=f"{fen_belge.dosya_adi} v{fen_belge.surum}", commit=False)
     denetim.kaydet(db, "taslak_soru", "ogretmen", ayse.id, hedef=f"taslak:{onayli_soru_taslagi.id}",
-                   onay="onaylandi", ayrinti={"duzenlendi": True, "aciklama": "Demo havuzuna yayımlandı"}, commit=False)
+                   onay="onaylandi", ayrinti={"duzenlendi": True, "aciklama": "Kazanım kontrolü tamamlanarak soru havuzuna yayımlandı"}, commit=False)
     denetim.kaydet(db, "soru_surum", "ogretmen", ayse.id, hedef=f"soru:{v2.id}",
                    kaynak_surumu="v1->v2", ayrinti={"onceki": v1.id}, commit=False)
     if teslim2:
