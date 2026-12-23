@@ -23,6 +23,13 @@ const OGRETMEN_SAYFALARI = [
   ["denetim", "Denetim"],
 ] as const;
 type Sayfa = (typeof OGRETMEN_SAYFALARI)[number][0];
+const GECERLI_SAYFALAR = new Set<string>(OGRETMEN_SAYFALARI.map(([k]) => k));
+
+function hashdenSayfa(): Sayfa {
+  if (typeof window === "undefined") return "ozet";
+  const temiz = window.location.hash.replace(/^#/, "");
+  return GECERLI_SAYFALAR.has(temiz) ? (temiz as Sayfa) : "ozet";
+}
 
 const ROL_ADI: Record<string, string> = {
   ogretmen: "Öğretmen",
@@ -127,13 +134,30 @@ export default function App() {
   const [hazir, setHazir] = useState(false);
   const [dersler, setDersler] = useState<Ders[]>([]);
   const [dersId, setDersId] = useState<number | null>(null);
-  const [sayfa, setSayfa] = useState<Sayfa>("ozet");
+  const [sayfa, setSayfaState] = useState<Sayfa>(() => hashdenSayfa());
   const [bekleyenSayisi, setBekleyenSayisi] = useState<number>(0);
   const [sifrePanelAcik, setSifrePanelAcik] = useState(false);
   const [yeniDersAcik, setYeniDersAcik] = useState(false);
 
+  const setSayfa = useCallback((yeni: Sayfa) => {
+    setSayfaState(yeni);
+    if (typeof window !== "undefined" && window.location.hash !== `#${yeni}`) {
+      window.history.pushState(null, "", `#${yeni}`);
+    }
+  }, []);
+
   const bekleyenYukle = useCallback(() => {
     api.ozet().then((o) => setBekleyenSayisi(o.bekleyen_taslak)).catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    const senkronla = () => setSayfaState(hashdenSayfa());
+    window.addEventListener("popstate", senkronla);
+    window.addEventListener("hashchange", senkronla);
+    return () => {
+      window.removeEventListener("popstate", senkronla);
+      window.removeEventListener("hashchange", senkronla);
+    };
   }, []);
 
   useEffect(() => {
@@ -146,7 +170,11 @@ export default function App() {
 
   useEffect(() => {
     if (!kullanici) return;
-    setSayfa("ozet");
+    const baslangic = hashdenSayfa();
+    setSayfaState(baslangic);
+    if (kullanici.rol === "ogretmen" && window.location.hash !== `#${baslangic}`) {
+      window.history.replaceState(null, "", `#${baslangic}`);
+    }
     setSifrePanelAcik(false);
     setYeniDersAcik(false);
     api.dersler().then((d) => { setDersler(d); setDersId(d[0]?.id ?? null); }).catch(() => setDersler([]));
@@ -157,13 +185,21 @@ export default function App() {
     if (kullanici?.rol === "ogretmen") bekleyenYukle();
   }, [sayfa, kullanici, bekleyenYukle]);
 
-  const cikis = () => { oturumAyarla(null); setKullanici(null); setBekleyenSayisi(0); };
+  const cikis = () => {
+    oturumAyarla(null);
+    setKullanici(null);
+    setBekleyenSayisi(0);
+    if (typeof window !== "undefined" && window.location.hash) {
+      window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+  };
 
   if (!hazir) return null;
   if (!kullanici) {
     return <Giris girdi={setKullanici} saglik={saglik} saglikHata={saglikHata} />;
   }
   const onayaGit = () => setSayfa("onay");
+  const aktifDers = dersler.find((d) => d.id === dersId);
 
   return (
     <main>
@@ -226,7 +262,7 @@ export default function App() {
           {dersId !== null && (
             <div key={dersId}>
               {sayfa === "soru" && <SoruUret dersId={dersId} onayaGit={onayaGit} />}
-              {sayfa === "havuz" && <SoruHavuzu dersId={dersId} />}
+              {sayfa === "havuz" && <SoruHavuzu dersId={dersId} dersAdi={aktifDers?.ad} sinif={aktifDers?.sinif} />}
               {sayfa === "belgeler" && <Belgeler dersId={dersId} />}
               {sayfa === "odevler" && <Odevler dersId={dersId} onayaGit={onayaGit} />}
               {sayfa === "ogrenciler" && <Ogrenciler dersId={dersId} onayaGit={onayaGit} />}

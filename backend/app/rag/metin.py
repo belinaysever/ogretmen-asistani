@@ -3,6 +3,8 @@ import re
 
 _TR_BUYUK = str.maketrans({"I": "ı", "İ": "i"})
 _KOK_UZUNLUGU = 5  # Türkçe eklemeli yapı için kaba kök: ilk 5 harf ("hücrenin" -> "hücre")
+_UNLULER = frozenset("aeıioöuüâîû")
+_YUMUSAMA_TERS = {"b": "p", "c": "ç", "d": "t", "ğ": "k"}
 
 DURAK = {
     "ve", "ile", "bir", "bu", "şu", "için", "gibi", "olan", "olarak", "daha", "çok", "her",
@@ -18,9 +20,18 @@ def normalize(metin: str) -> str:
     return re.sub(r"\s+", " ", metin.translate(_TR_BUYUK).lower()).strip()
 
 
+def _kok_cikar(kelime: str) -> str:
+    """5 harf kök sınırındaki Türkçe ünsüz yumuşamalarını (kitabı->kitap, örneği->örnek, sonucu->sonuç) dengeler."""
+    if len(kelime) > _KOK_UZUNLUGU and kelime[_KOK_UZUNLUGU] in _UNLULER:
+        son = kelime[_KOK_UZUNLUGU - 1]
+        if son in _YUMUSAMA_TERS:
+            return kelime[: _KOK_UZUNLUGU - 1] + _YUMUSAMA_TERS[son]
+    return kelime[:_KOK_UZUNLUGU]
+
+
 def tokenler(metin: str) -> list[str]:
     kelimeler = re.findall(r"[a-zçğıöşüâîû0-9]+", normalize(metin))
-    return [k[:_KOK_UZUNLUGU] for k in kelimeler if len(k) > 2 and k not in DURAK]
+    return [_kok_cikar(k) for k in kelimeler if len(k) > 2 and k not in DURAK]
 
 
 def cumleler(metin: str) -> list[str]:

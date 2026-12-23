@@ -36,9 +36,48 @@ function Teslimler({ odevId, onayaGit, kaliteYenile }: { odevId: number; onayaGi
   const { veri, hata, yukle } = useVeri(() => api.teslimler(odevId), [odevId]);
   const yenileHepsi = () => { yukle(); kaliteYenile(); };
   const islem = useIslem();
+  const topluIslem = useIslem();
+  const [topluSonuc, setTopluSonuc] = useState<{ uretilen_sayisi: number; atlanan_sayisi: number } | null>(null);
+
+  useEffect(() => {
+    setTopluSonuc(null);
+  }, [odevId]);
+
+  const bekleyenTeslimler = (veri ?? []).filter((t) => !t.not && (!t.taslak || t.taslak.durum === "reddedildi"));
+
   return (
-    <>
-      <Hata mesaj={hata ?? islem.hata} />
+    <Bolum
+      baslik={`Teslimler (${veri?.length ?? 0})`}
+      sag={
+        bekleyenTeslimler.length > 0 ? (
+          <button
+            className="yesil-buton kucuk"
+            disabled={topluIslem.mesgul || islem.mesgul}
+            onClick={() =>
+              topluIslem.calistir(async () => {
+                const res = await api.topluDegerlendir(odevId);
+                setTopluSonuc(res);
+                yenileHepsi();
+              })
+            }
+          >
+            {topluIslem.mesgul
+              ? "Toplu değerlendiriliyor…"
+              : `Bekleyen Teslimleri Toplu Değerlendir (${bekleyenTeslimler.length})`}
+          </button>
+        ) : undefined
+      }
+    >
+      <Hata mesaj={hata ?? islem.hata ?? topluIslem.hata} />
+      {topluSonuc && (
+        <p className="basari" style={{ marginTop: 0, marginBottom: 10 }}>
+          {topluSonuc.uretilen_sayisi} teslim için değerlendirme taslağı üretildi
+          {topluSonuc.atlanan_sayisi > 0 ? ` (${topluSonuc.atlanan_sayisi} mevcut taslaklı/kesin notlu teslim atlandı)` : ""}.{" "}
+          {topluSonuc.uretilen_sayisi > 0 && (
+            <button className="ikincil kucuk" onClick={onayaGit}>Onay Kuyruğunda İncele →</button>
+          )}
+        </p>
+      )}
       {veri?.length === 0 && <p>Bu ödeve teslim yok.</p>}
       {veri?.map((t) => (
         <article key={t.id} className="kart">
@@ -68,7 +107,7 @@ function Teslimler({ odevId, onayaGit, kaliteYenile }: { odevId: number; onayaGi
           <KesinlestirFormu t={t} yenile={yenileHepsi} />
         </article>
       ))}
-    </>
+    </Bolum>
   );
 }
 
@@ -195,7 +234,7 @@ export default function Odevler({ dersId, onayaGit }: { dersId: number; onayaGit
         </div>
         {odevler?.length === 0 && <p>Bu derste ödev yok.</p>}
       </Bolum>
-      {odevId && <Bolum baslik="Teslimler"><Teslimler odevId={odevId} onayaGit={onayaGit} kaliteYenile={kaliteYukle} /></Bolum>}
+      {odevId && <Teslimler odevId={odevId} onayaGit={onayaGit} kaliteYenile={kaliteYukle} />}
     </>
   );
 }

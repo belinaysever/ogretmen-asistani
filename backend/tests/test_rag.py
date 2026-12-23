@@ -8,11 +8,23 @@ from tests.conftest import FEN, OGRETMEN, OGRETMEN2, basit_pdf, h
 def test_turkce_normalizasyon():
     assert tokenler("HÜCRENİN Duvarı") == tokenler("hücrenin duvarı")
     assert tokenler("hücrenin")[0] == tokenler("hücre")[0]
+    # Türkçe ünsüz yumuşaması: 5 harf sınırında p/b, ç/c, t/d, k/ğ eşleşmesi
+    assert tokenler("kitap")[0] == tokenler("kitabın")[0]
+    assert tokenler("örnek")[0] == tokenler("örneği")[0]
+    assert tokenler("sonuç")[0] == tokenler("sonucu")[0]
+    assert tokenler("çeşit")[0] == tokenler("çeşidi")[0]
 
 
-def test_pasajlar_sayfa_numarasini_korur():
+def test_pasajlar_sayfa_numarasini_ve_cumle_ortusmesini_korur():
     p = pasajlara_bol(["Bir. Iki.", "", "Uc."])
     assert [x.sayfa for x in p] == [1, 3]
+
+    uzun_sayfa = "Birinci cümle burada. İkinci cümle bağlam taşır. Üçüncü cümle devam eder."
+    bolunen = pasajlara_bol([uzun_sayfa], max_karakter=52, ortusme_cumle=1)
+    assert len(bolunen) == 2
+    assert all(x.sayfa == 1 for x in bolunen)
+    assert "İkinci cümle bağlam taşır." in bolunen[0].metin
+    assert bolunen[1].metin.startswith("İkinci cümle bağlam taşır.")
 
 
 def test_arama_dogru_sayfayi_getirir(client):

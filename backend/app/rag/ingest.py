@@ -218,22 +218,35 @@ def pdf_sayfalari(veri: bytes) -> list[str]:
     return [_sayfa_metni_cikar(p) for p in reader.pages]
 
 
-def pasajlara_bol(sayfalar: list[str], max_karakter: int = 900) -> list[PasajTaslagi]:
-    """Her sayfayı cümle sınırlarında, sayfa numarasını kaybetmeden parçalar."""
+def pasajlara_bol(
+    sayfalar: list[str], max_karakter: int = 900, ortusme_cumle: int = 1
+) -> list[PasajTaslagi]:
+    """Her sayfayı cümle sınırlarında, sayfa numarasını ve bağlam sürekliliğini koruyarak parçalar."""
     pasajlar: list[PasajTaslagi] = []
     for no, metin in enumerate(sayfalar, start=1):
         if not metin.strip():
             continue
-        parca = ""
+        parca_cumleler: list[str] = []
         sira = 0
         for cumle in cumleler(metin):
-            if parca and len(parca) + len(cumle) > max_karakter:
-                pasajlar.append(PasajTaslagi(no, sira, parca.strip()))
+            aday = " ".join([*parca_cumleler, cumle])
+            if parca_cumleler and len(aday) > max_karakter:
+                pasajlar.append(PasajTaslagi(no, sira, " ".join(parca_cumleler)))
                 sira += 1
-                parca = ""
-            parca += cumle + " "
-        if parca.strip():
-            pasajlar.append(PasajTaslagi(no, sira, parca.strip()))
+                tasinan = parca_cumleler[-ortusme_cumle:] if ortusme_cumle > 0 else []
+                tasinan_metin = " ".join(tasinan)
+                if (
+                    tasinan
+                    and len(tasinan_metin) <= int(max_karakter * 0.65)
+                    and len(tasinan_metin) + 1 + len(cumle) <= max_karakter
+                ):
+                    parca_cumleler = [*tasinan, cumle]
+                else:
+                    parca_cumleler = [cumle]
+            else:
+                parca_cumleler.append(cumle)
+        if parca_cumleler:
+            pasajlar.append(PasajTaslagi(no, sira, " ".join(parca_cumleler)))
     return pasajlar
 
 

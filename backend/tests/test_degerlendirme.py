@@ -120,3 +120,27 @@ def test_teslim_zamanlama_ve_yanit_guncelleme_uyarisi(client, db):
                        json={"yanit": "Güncellenmiş farklı yanıt metni."}).status_code == 201
     guncel = db.get(Taslak, taslak["id"])
     assert guncel.belirsiz and any("güncelledi" in u for u in guncel.uyarilar)
+
+
+def test_toplu_degerlendirme_taslagi_ve_yetki(client, db):
+    from app.models import Teslim
+    from tests.conftest import OGRETMEN2
+
+    # Yetkisiz kullanıcılar (öğrenci ve başka dersin öğretmeni) toplu değerlendirme başlatamaz
+    assert client.post("/odevler/1/toplu-degerlendirme-taslagi", headers=h(OGRENCI1)).status_code == 403
+    assert client.post("/odevler/1/toplu-degerlendirme-taslagi", headers=h(OGRETMEN2)).status_code == 403
+
+    beklenen_teslim = db.query(Teslim).filter_by(odev_id=1).count()
+    assert beklenen_teslim >= 2
+
+    r1 = client.post("/odevler/1/toplu-degerlendirme-taslagi", headers=h(OGRETMEN))
+    assert r1.status_code == 200
+    veri1 = r1.json()
+    assert veri1["uretilen_sayisi"] == beklenen_teslim and veri1["atlanan_sayisi"] == 0
+    assert len(veri1["taslak_idleri"]) == beklenen_teslim
+    assert db.query(NotKaydi).count() == 0  # toplu taslak da notu kesinleştirmez
+
+    # İkinci kez çağrıldığında bekleyen taslakları olanlar mükerrer üretilmez, atlanır
+    r2 = client.post("/odevler/1/toplu-degerlendirme-taslagi", headers=h(OGRETMEN))
+    assert r2.status_code == 200
+    assert r2.json()["uretilen_sayisi"] == 0 and r2.json()["atlanan_sayisi"] == beklenen_teslim

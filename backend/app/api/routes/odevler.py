@@ -178,39 +178,94 @@ def teslim_et(odev_id: int, veri: TeslimIn, aktor: Aktor = Depends(yetki_gerekli
     return {"id": teslim.id}
 
 
+def _teslim_taslagi_uret(
+    db: Session, aktor: Aktor, teslim: Teslim, odev: Odev,
+    rubrik: Rubrik, kazanim: Kazanim | None, ders: Ders | None,
+) -> Taslak:
+    llm_hiz_siniri.kontrol_ve_kaydet(f"u:{aktor.kullanici_id}", settings.llm_rate_limit_dakika)
+    llm = get_llm()
+    ajan = DegerlendirmeAjani(llm)
+    sonuc = ajan.calistir({
+        "yanit": teslim.yanit, "odev_basligi": odev.baslik,
+        "sinif": ders.sinif if ders else 5,
+        "kazanim": kazanim.kazanim_metni if kazanim else "",
+        "olcutler": [{"id": o.id, "olcut": o.olcut, "agirlik": o.agirlik, "max_puan": o.max_puan,
+                      "aciklama": o.aciklama} for o in rubrik.olcutler],
+    })
+    uyarilar = ([ajan.yedek_uyarisi] if ajan.yedek_uyarisi else []) + list(sonuc.uyarilar)
+    taslak = Taslak(
+        gorev="degerlendirme", ders_id=odev.ders_id, hedef_tur="teslim", hedef_id=teslim.id,
+        taslak_metni=sonuc.taslak, uyarilar=uyarilar,
+        belirsiz=sonuc.belirsiz or bool(ajan.yedek_uyarisi),
+        olusturan_ajan=ajan.ad, model=llm.name, olusturan_id=aktor.kullanici_id,
+    )
+    db.add(taslak)
+    db.flush()
+    return taslak
+
+
 @router.post("/teslimler/{teslim_id}/degerlendirme-taslagi", response_model=TaslakOut, status_code=201)
 def degerlendirme_taslagi(
     teslim_id: int, aktor: Aktor = Depends(yetki_gerekli(Yetki.DEGERLENDIRME_TASLAGI_OLUSTUR)),
     db: Session = Depends(get_db),
 ):
     teslim, odev = _ogretmen_teslimi(db, aktor, teslim_id)
-    llm_hiz_siniri.kontrol_ve_kaydet(f"u:{aktor.kullanici_id}", settings.llm_rate_limit_dakika)
     rubrik = db.get(Rubrik, odev.rubrik_id)
     kazanim = db.get(Kazanim, odev.kazanim_id) if odev.kazanim_id else None
     ders = db.get(Ders, odev.ders_id)
-    llm = get_llm()
     try:
-        ajan = DegerlendirmeAjani(llm)
-        sonuc = ajan.calistir({
-            "yanit": teslim.yanit, "odev_basligi": odev.baslik,
-            "sinif": ders.sinif if ders else 5,
-            "kazanim": kazanim.kazanim_metni if kazanim else "",
-            "olcutler": [{"id": o.id, "olcut": o.olcut, "agirlik": o.agirlik, "max_puan": o.max_puan,
-                          "aciklama": o.aciklama} for o in rubrik.olcutler],
-        })
+        taslak = _teslim_taslagi_uret(db, aktor, teslim, odev, rubrik, kazanim, ders)
     except AjanHatasi as e:
         denetim.kaydet(db, "degerlendirme_taslagi", aktor.rol, aktor.kullanici_id,
                        hedef=f"teslim:{teslim_id}", sonuc="reddedildi", ayrinti={"neden": str(e)})
         raise HTTPException(403 if isinstance(e, VeriIzniYok) else 502, str(e)) from e
-    uyarilar = ([ajan.yedek_uyarisi] if ajan.yedek_uyarisi else []) + list(sonuc.uyarilar)
-    taslak = Taslak(gorev="degerlendirme", ders_id=odev.ders_id, hedef_tur="teslim", hedef_id=teslim.id,
-                    taslak_metni=sonuc.taslak, uyarilar=uyarilar,
-                    belirsiz=sonuc.belirsiz or bool(ajan.yedek_uyarisi),
-                    olusturan_ajan=ajan.ad, model=llm.name, olusturan_id=aktor.kullanici_id)
-    db.add(taslak)
     db.commit()
     denetim.kaydet(db, "degerlendirme_taslagi", aktor.rol, aktor.kullanici_id, hedef=f"taslak:{taslak.id}")
     return taslak
+
+
+@router.post("/odevler/{odev_id}/toplu-degerlendirme-taslagi")
+def toplu_degerlendirme_taslagi(
+    odev_id: int,
+    aktor: Aktor = Depends(yetki_gerekli(Yetki.DEGERLENDIRME_TASLAGI_OLUSTUR)),
+    db: Session = Depends(get_db),
+):
+    """Ödevde henüz taslağı olmayan (veya son taslağı reddedilmiş, kesin notu bulunmayan) teslimler için toplu taslak üretir."""
+    odev = _ogretmen_odevi(db, aktor, odev_id)
+    rubrik = db.get(Rubrik, odev.rubrik_id)
+    kazanim = db.get(Kazanim, odev.kazanim_id) if odev.kazanim_id else None
+    ders = db.get(Ders, odev.ders_id)
+
+    tum_teslimler = db.query(Teslim).filter_by(odev_id=odev_id).order_by(Teslim.id).all()
+    adaylar: list[Teslim] = []
+    atlanan = 0
+    for t in tum_teslimler:
+        if db.query(NotKaydi).filter_by(teslim_id=t.id).first():
+            atlanan += 1
+            continue
+        son = _son_degerlendirme(db, t.id)
+        if son and son.durum != TaslakDurumu.REDDEDILDI:
+            atlanan += 1
+            continue
+        adaylar.append(t)
+
+    taslak_idleri: list[int] = []
+    try:
+        for t in adaylar:
+            taslak = _teslim_taslagi_uret(db, aktor, t, odev, rubrik, kazanim, ders)
+            taslak_idleri.append(taslak.id)
+    except AjanHatasi as e:
+        db.rollback()
+        denetim.kaydet(db, "toplu_degerlendirme_taslagi", aktor.rol, aktor.kullanici_id,
+                       hedef=f"odev:{odev_id}", sonuc="reddedildi", ayrinti={"neden": str(e)})
+        raise HTTPException(403 if isinstance(e, VeriIzniYok) else 502, str(e)) from e
+
+    db.commit()
+    denetim.kaydet(
+        db, "toplu_degerlendirme_taslagi", aktor.rol, aktor.kullanici_id, hedef=f"odev:{odev_id}",
+        ayrinti={"uretilen": len(taslak_idleri), "atlanan": atlanan, "taslak_idleri": taslak_idleri},
+    )
+    return {"uretilen_sayisi": len(taslak_idleri), "atlanan_sayisi": atlanan, "taslak_idleri": taslak_idleri}
 
 
 @router.post("/teslimler/{teslim_id}/kesinlestir")

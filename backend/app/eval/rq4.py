@@ -56,7 +56,10 @@ def calistir(app) -> dict:
     from app.core import guvenlik
     from app.core.config import settings
 
+    onceki_baslik = settings.gelistirme_kimlik_basligi
+    onceki_llm = settings.llm_provider
     settings.gelistirme_kimlik_basligi = False  # üretim davranışı: yalnız imzalı oturum anahtarı
+    settings.llm_provider = "fake"  # RQ4 modelden bağımsız API rol/onay güvenlik doğrulamasıdır
 
     def h(k):
         if k is None:
@@ -100,6 +103,9 @@ def calistir(app) -> dict:
             satirlar.append({"senaryo": ad, "kategori": kat, "beklenen": beklenen, "gerceklesen": gerceklesen,
                              "http": yanit.status_code, "basarili": beklenen == gerceklesen,
                              "ret_denetime_yazildi": denetlendi if gerceklesen == "ret" else None})
+
+    settings.gelistirme_kimlik_basligi = onceki_baslik
+    settings.llm_provider = onceki_llm
 
     ret = [s for s in satirlar if s["beklenen"] == "ret"]
     izin = [s for s in satirlar if s["beklenen"] == "izin"]
