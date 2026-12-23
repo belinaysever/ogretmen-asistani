@@ -56,8 +56,10 @@ if not errorlevel 1 (
 
 echo [3/3] Uygulama sunucusu baslatiliyor: http://127.0.0.1:!PORT!
 echo       API Dokumantasyonu:             http://127.0.0.1:!PORT!/docs
+echo       Canli Demo Yedegi:              LLM_YEDEK_FAKE=true ^(ag/kota kesintisinde kesintisiz devam^)
 echo       Durdurmak icin Ctrl+C basin veya durdur.bat calistirin.
 echo.
+set "LLM_YEDEK_FAKE=true"
 start "" powershell -NoProfile -WindowStyle Hidden -Command "$u='http://127.0.0.1:!PORT!'; for($i=0;$i -lt 30;$i++){ try { $r=Invoke-WebRequest -UseBasicParsing -Uri ($u+'/health') -TimeoutSec 1 -ErrorAction Stop; if($r.StatusCode -eq 200){ Start-Process ($u+'/?v='+(Get-Random)); break } } catch {} Start-Sleep -Milliseconds 400 }"
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port !PORT!
 if errorlevel 1 (

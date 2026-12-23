@@ -33,7 +33,7 @@ class Settings(BaseSettings):
 
     llm_provider: str = "fake"  # fake | groq | openai | ollama
     groq_api_key: str = ""
-    groq_model: str = "llama-3.3-70b-versatile"
+    groq_model: str = "openai/gpt-oss-20b"
     openai_api_key: str = ""
     openai_model: str = "gpt-4o"
     ollama_base_url: str = "http://localhost:11434"

@@ -817,8 +817,118 @@ pre {
   background: var(--zemin-yumusak);
 }
 
+/* ================= YAZDIRILABİLİR SINAV KAĞIDI & CEVAP ANAHTARI ================= */
+.sinav-onizleme-kapsayici {
+  margin-bottom: 18px;
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--zemin-yumusak);
+  border: 1px solid var(--cizgi-koyu);
+}
+
+.sinav-arac-cubugu {
+  margin-bottom: 12px;
+}
+
+.sinav-kagidi-belge {
+  background: #ffffff;
+  color: #161616;
+  border: 1px solid var(--cizgi-koyu);
+  border-top: 4px solid var(--bordo);
+  border-radius: 10px;
+  padding: 24px 28px;
+  box-shadow: var(--golge);
+}
+
+.sinav-kagidi-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #2b1019;
+}
+
+.sinav-ogrenci-bilgi {
+  font-size: 13px;
+  line-height: 1.85;
+  text-align: right;
+}
+
+.sinav-sorulari {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sinav-soru-oge {
+  padding-bottom: 14px;
+  border-bottom: 1px dashed #d8d0d3;
+}
+.sinav-soru-oge:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.sinav-soru-metin {
+  font-size: 14.5px;
+  line-height: 1.55;
+  margin-bottom: 8px;
+}
+
+.sinav-siklar {
+  list-style: none;
+  padding: 0 0 0 14px;
+  margin: 6px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 14px;
+}
+
+.sinav-dy {
+  margin: 8px 0 0 14px;
+  font-size: 13.8px;
+  font-weight: 550;
+}
+
+.sinav-acik-alan {
+  margin: 10px 0 4px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cevap-cizgisi {
+  border-bottom: 1px dotted #8c8286;
+  height: 10px;
+}
+
+.sinav-anahtar-kutu {
+  margin: 8px 0 0 14px;
+  padding: 8px 12px;
+  border-radius: 7px;
+  background: var(--yesil-acik);
+  border: 1px solid var(--yesil-kenar);
+  font-size: 13.5px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
 @media print {
-  .ust, .sekmeler, button, input, select, textarea, details { display: none !important; }
-  .bolum { box-shadow: none; border: none; padding: 0; }
-  .veli-onizleme-karti { border: 1px solid #999; box-shadow: none; page-break-inside: avoid; }
+  body { background: #fff !important; }
+  main { max-width: 100%; padding: 0; margin: 0; }
+  .ust, .sekmeler, button, input, select, textarea, details, .print-gizle { display: none !important; }
+  .bolum { box-shadow: none; border: none; padding: 0; margin: 0; }
+  .bolum-baslik { display: none !important; }
+  .sinav-onizleme-kapsayici { background: transparent; border: none; padding: 0; margin: 0; }
+  .veli-onizleme-karti, .sinav-kagidi-belge { border: 1px solid #999; box-shadow: none; page-break-inside: avoid; }
+  .sinav-kagidi-belge { border: none; padding: 6px 4px; page-break-inside: auto; }
+  .sinav-soru-oge { page-break-inside: avoid; }
 }

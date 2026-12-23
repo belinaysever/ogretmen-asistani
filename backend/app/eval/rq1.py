@@ -16,8 +16,36 @@ from app.models import Pasaj
 from app.rag.store import depo
 
 
-def calistir(db: Session, llm, soru_dosyasi: Path) -> dict:
+def _dengeli_alt_kume(sorular: list[dict], max_soru: int) -> list[dict]:
+    """Ücretsiz API günlük kota sınırlarında (ör. Groq 100 RPD) kazanım dengesini koruyan alt örneklem seçer."""
+    if max_soru <= 0 or len(sorular) <= max_soru:
+        return sorular
+    dis = [s for s in sorular if s.get("kapsam_disi")]
+    ic = [s for s in sorular if not s.get("kapsam_disi")]
+    hedef_dis = min(len(dis), max(2, max_soru // 4))
+    hedef_ic = max(1, max_soru - hedef_dis)
+
+    gruplar: dict[str, list[dict]] = {}
+    for s in ic:
+        gruplar.setdefault(s.get("kazanim_kodu", ""), []).append(s)
+    secilen_ic: list[dict] = []
+    tur = 0
+    while len(secilen_ic) < hedef_ic:
+        eklendi = False
+        for g in gruplar.values():
+            if tur < len(g) and len(secilen_ic) < hedef_ic:
+                secilen_ic.append(g[tur])
+                eklendi = True
+        if not eklendi:
+            break
+        tur += 1
+    return secilen_ic + dis[:hedef_dis]
+
+
+def calistir(db: Session, llm, soru_dosyasi: Path, max_soru: int | None = None) -> dict:
     sorular = json.loads(soru_dosyasi.read_text(encoding="utf-8"))["sorular"]
+    if max_soru:
+        sorular = _dengeli_alt_kume(sorular, max_soru)
     vdepo = depo(db)
     ders_idleri = {s["ders_id"] for s in sorular}
     sayfa_metinleri: dict[int, dict[int, str]] = {d: {} for d in ders_idleri}

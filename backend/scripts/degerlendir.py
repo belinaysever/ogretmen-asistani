@@ -26,6 +26,12 @@ ap.add_argument(
     action="store_true",
     help="Geçici veritabanında rapor §8 pilot ölçeğinde (≥60 soru, ≥45 teslim değerlendirmesi, ≥30 veli raporu) sentetik çalışma üretir.",
 )
+ap.add_argument(
+    "--max-soru",
+    type=int,
+    default=None,
+    help="Ücretsiz API günlük kotaları (ör. Groq 100 istek/gün) için kazanım dengeli RQ1 alt örneklem boyutu.",
+)
 ap.add_argument("--veri", default=str(KOK.parent / "data" / "eval"))
 ap.add_argument("--cikti", default=str(KOK.parent / "docs" / "degerlendirme_sonuclari.md"))
 args = ap.parse_args()
@@ -56,7 +62,13 @@ from app.seed import ornek_veri_yukle  # noqa: E402
 
 veri = Path(args.veri)
 db_etiket = args.db or _gercek.database_url
-sonuc: dict = {"meta": {"model": settings.llm_provider, "arama": settings.vector_store, "db": db_etiket}}
+_aktif_model = (
+    f"groq ({settings.groq_model})" if settings.llm_provider == "groq"
+    else f"openai ({settings.openai_model})" if settings.llm_provider == "openai"
+    else f"ollama ({settings.ollama_model})" if settings.llm_provider == "ollama"
+    else settings.llm_provider
+)
+sonuc: dict = {"meta": {"model": _aktif_model, "arama": settings.vector_store, "db": db_etiket}}
 
 
 def taze_db():
@@ -69,10 +81,10 @@ def taze_db():
 
 
 if "1" in args.rq:
-    print("RQ1: RAG vs belgesiz ...")
+    print("RQ1: RAG vs belgesiz ...", flush=True)
     taze_db()
     with SessionLocal() as s:
-        sonuc["rq1"] = rq1.calistir(s, get_llm(), veri / "rq1_sorular.json")
+        sonuc["rq1"] = rq1.calistir(s, get_llm(), veri / "rq1_sorular.json", max_soru=args.max_soru)
 
 if "4" in args.rq:
     print("RQ4: güvenlik senaryoları ...")
@@ -177,8 +189,13 @@ if {"2", "3"} & set(args.rq):
 
 cikti = Path(args.cikti)
 cikti.write_text(rapor.olustur(sonuc), encoding="utf-8")
-ham = veri / "sonuclar"
-ham.mkdir(exist_ok=True)
-(ham / "son_calistirma.json").write_text(json.dumps(sonuc, ensure_ascii=False, indent=1, default=str),
-                                         encoding="utf-8")
-print(f"Rapor: {cikti}\nHam sonuçlar: {ham / 'son_calistirma.json'}")
+varsayilan_cikti = (KOK.parent / "docs" / "degerlendirme_sonuclari.md").resolve()
+if cikti.resolve() == varsayilan_cikti:
+    ham = veri / "sonuclar"
+    ham.mkdir(exist_ok=True)
+    (ham / "son_calistirma.json").write_text(
+        json.dumps(sonuc, ensure_ascii=False, indent=1, default=str), encoding="utf-8"
+    )
+    print(f"Rapor: {cikti}\nHam sonuçlar: {ham / 'son_calistirma.json'}")
+else:
+    print(f"Rapor: {cikti}")

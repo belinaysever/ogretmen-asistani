@@ -16,8 +16,8 @@ class LLMClient(ABC):
 
 
 def json_coz(metin: str) -> dict:
-    """Model çıktısındaki JSON'u ayıklar (```json bloklarını da kabul eder)."""
-    metin = metin.strip()
+    """Model çıktısındaki JSON'u ayıklar (<think> bloklarını ve ```json çitlerini temizler)."""
+    metin = re.sub(r"<think>.*?</think>", "", metin, flags=re.S).strip()
     blok = re.search(r"```(?:json)?\s*(.*?)```", metin, re.S)
     if blok:
         metin = blok.group(1)

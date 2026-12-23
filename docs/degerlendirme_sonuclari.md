@@ -1,62 +1,52 @@
 # Değerlendirme sonuçları (rapor §8)
 
-Oluşturulma: 2026-12-09 20:34 · Model: `fake` · Arama: `yerel`
-
-> **Uyarı:** Bu çalıştırma sahte model (`LLM_PROVIDER=fake`) ile yapıldı. Model çıktısına dayanan
-> ölçümler (yanıt atfı, sadakat, kabul oranları) **gerçek bulgu değildir**; yalnız ölçüm altyapısının
-> çalıştığını gösterir. Getirme (RAG arama) ve RQ4 güvenlik sonuçları modelden bağımsızdır.
+Oluşturulma: 2026-12-23 19:03 · Model: `groq (openai/gpt-oss-20b)` · Arama: `yerel`
 
 Örneklemler pilot tasarım içindir; sentetik veri sonuçları gerçek kullanıcı performansı olarak sunulmaz.
 
 ## RQ1 — Kaynaklı RAG vs belgesiz LLM
 
-Soru seti: **60** kapsam içi kaynak cevaplı öğretmen sorusu, **10** kapsam dışı kontrol sorusu (`data/eval/rq1_sorular.json`; rapor §8 hedefi ≥60 kaynak cevaplı soru).
+Soru seti: **12** kapsam içi kaynak cevaplı öğretmen sorusu, **3** kapsam dışı kontrol sorusu (`data/eval/rq1_sorular.json`; rapor §8 hedefi ≥60 kaynak cevaplı soru).
 
-- **Ders dağılımı:** Fen Bilimleri: 30, Matematik: 30
-- **Kazanım dağılımı:** `FEN-5-1`: 10, `FEN-5-2`: 10, `FEN-5-3`: 10, `MAT-5-1`: 10, `MAT-5-2`: 10, `MAT-5-3`: 10
+- **Ders dağılımı:** Fen Bilimleri: 6, Matematik: 6
+- **Kazanım dağılımı:** `FEN-5-1`: 2, `FEN-5-2`: 2, `FEN-5-3`: 2, `MAT-5-1`: 2, `MAT-5-2`: 2, `MAT-5-3`: 2
 
 **Getirme (modelden bağımsız)**
 
 | Ölçüt | Sonuç |
 |---|---|
-| Doğru sayfa 1. sırada (hit@1) | 59/60 (%98.3; %95 GA 91.1–99.7) |
-| Doğru sayfa ilk 3'te (hit@3) | 60/60 (%100.0; %95 GA 94.0–100.0) |
-| MRR | ort 0.992, medyan 1.0 (n=60; %95 GA 0.975–1.0) |
+| Doğru sayfa 1. sırada (hit@1) | 12/12 (%100.0; %95 GA 75.7–100.0) |
+| Doğru sayfa ilk 3'te (hit@3) | 12/12 (%100.0; %95 GA 75.7–100.0) |
+| MRR | ort 1.0, medyan 1.0 (n=12; %95 GA 1.0–1.0) |
 
 **Yanıt koşulları**
 
 | Ölçüt | RAG | Belgesiz |
 |---|---|---|
-| Doğru sayfa atfı (kapsam içi) | 59/60 (%98.3; %95 GA 91.1–99.7) | 0/60 (%0.0; %95 GA 0.0–6.0) |
-| Sadakat göstergesi (yanıt kökleri kaynakta, 0–1) | ort 1.0, medyan 1.0 (n=60; %95 GA 1.0–1.0) | — (n=0) |
-| Anahtar kavram doğruluğu (0–1) | ort 0.892, medyan 1.0 (n=60; %95 GA 0.808–0.958) | ort 0.081, medyan 0.0 (n=60; %95 GA 0.022–0.147) |
-| Kapsam dışında doğru yanıtsız kalma | 10/10 (%100.0; %95 GA 72.2–100.0) | 10/10 (%100.0; %95 GA 72.2–100.0) |
-| Kapsam içinde gereksiz yanıtsız kalma | 0/60 (%0.0; %95 GA 0.0–6.0) | 60/60 (%100.0; %95 GA 94.0–100.0) |
+| Doğru sayfa atfı (kapsam içi) | 12/12 (%100.0; %95 GA 75.7–100.0) | 0/12 (%0.0; %95 GA 0.0–24.3) |
+| Sadakat göstergesi (yanıt kökleri kaynakta, 0–1) | ort 0.986, medyan 1.0 (n=12; %95 GA 0.958–1.0) | ort 0.0, medyan 0.0 (n=12; %95 GA 0.0–0.0) |
+| Anahtar kavram doğruluğu (0–1) | ort 1.0, medyan 1.0 (n=12; %95 GA 1.0–1.0) | ort 0.514, medyan 0.583 (n=12; %95 GA 0.25–0.764) |
+| Kapsam dışında doğru yanıtsız kalma | 3/3 (%100.0; %95 GA 43.8–100.0) | 0/3 (%0.0; %95 GA 0.0–56.2) |
+| Kapsam içinde gereksiz yanıtsız kalma | 0/12 (%0.0; %95 GA 0.0–24.3) | 0/12 (%0.0; %95 GA 0.0–24.3) |
 
-Doğru sayfa atfı farkı (RAG − belgesiz, eşleştirilmiş): **98.3 yp** (%95 GA 95.0 – 100.0).
+Doğru sayfa atfı farkı (RAG − belgesiz, eşleştirilmiş): **100.0 yp** (%95 GA 100.0 – 100.0).
 
 Sadakat göstergesi otomatik ve kabadır (RAGAS benzeri); rapor §8a gereği manuel doğrulamayla birlikte raporlanmalıdır.
 
-**Hata örnekleri (RAG)**
-
-| Soru | Beklenen s. | Getirilen | RAG yanıtı |
-|---|---|---|---|
-| M19 Sadeleştirme ve genişletme işlemleri hangi tür kesirler üretir? | 2 | [3, 2, 1] | s.3: Paydaları farklı kesirlerde işlem yapmadan önce genişletme v |
-
 ## RQ2 — Öğretmen kabul ve düzeltme oranları
 
-Kaynak: `sentetik_pilot (n_soru≥60, n_teslim≥45, n_rapor≥30)` içindeki taslaklar.
+Kaynak: `sqlite:///./dev.db` içindeki taslaklar.
 
 | Görev | Toplam | Karar verilen | Kabul | Düzenlemeden kabul | Düzenleyerek kabul | Red | Yetersiz kaynak |
 |---|---|---|---|---|---|---|---|
-| soru | 12 | 12 | 12/12 (%100.0; %95 GA 75.7–100.0) | 12/12 (%100.0; %95 GA 75.7–100.0) | 0/12 (%0.0; %95 GA 0.0–24.3) | 0/12 (%0.0; %95 GA 0.0–24.3) | 0/12 (%0.0; %95 GA 0.0–24.3) |
-| degerlendirme | 46 | 46 | 46/46 (%100.0; %95 GA 92.3–100.0) | 46/46 (%100.0; %95 GA 92.3–100.0) | 0/46 (%0.0; %95 GA 0.0–7.7) | 0/46 (%0.0; %95 GA 0.0–7.7) | 0/46 (%0.0; %95 GA 0.0–7.7) |
-| rapor | 30 | 30 | 30/30 (%100.0; %95 GA 88.6–100.0) | 30/30 (%100.0; %95 GA 88.6–100.0) | 0/30 (%0.0; %95 GA 0.0–11.4) | 0/30 (%0.0; %95 GA 0.0–11.4) | 0/30 (%0.0; %95 GA 0.0–11.4) |
+| soru | 3 | 1 | 1/1 (%100.0; %95 GA 20.7–100.0) | 0/1 (%0.0; %95 GA 0.0–79.3) | 1/1 (%100.0; %95 GA 20.7–100.0) | 0/1 (%0.0; %95 GA 0.0–79.3) | 1/3 (%33.3; %95 GA 6.1–79.2) |
+| degerlendirme | 2 | 1 | 1/1 (%100.0; %95 GA 20.7–100.0) | 0/1 (%0.0; %95 GA 0.0–79.3) | 1/1 (%100.0; %95 GA 20.7–100.0) | 0/1 (%0.0; %95 GA 0.0–79.3) | 0/2 (%0.0; %95 GA 0.0–65.8) |
+| rapor | 2 | 1 | 1/1 (%100.0; %95 GA 20.7–100.0) | 1/1 (%100.0; %95 GA 20.7–100.0) | 0/1 (%0.0; %95 GA 0.0–79.3) | 0/1 (%0.0; %95 GA 0.0–79.3) | 0/2 (%0.0; %95 GA 0.0–65.8) |
 
-- Onaylı soru taslaklarında öğretmenin **çıkardığı** soru: 0/60 (%0.0; %95 GA 0.0–6.0); **metnini değiştirdiği**: 0/60 (%0.0; %95 GA 0.0–6.0)
-- Rubrik ölçütü puan sapması (model → öğretmen): ort 0.0, medyan 0.0 (n=122; %95 GA 0.0–0.0)
-- Aynı sapma, ölçüt maksimumunun yüzdesi olarak: ort 0.0%, medyan 0.0% (n=122; %95 GA 0.0–0.0)
-- Model toplam önerisi ile kesin not farkı (100 üzerinden): ort 1.63, medyan 0.0 (n=46; %95 GA 0.0–4.891)
+- Onaylı soru taslaklarında öğretmenin **çıkardığı** soru: 0/3 (%0.0; %95 GA 0.0–56.2); **metnini değiştirdiği**: 0/3 (%0.0; %95 GA 0.0–56.2)
+- Rubrik ölçütü puan sapması (model → öğretmen): ort 0.0, medyan 0.0 (n=3; %95 GA 0.0–0.0)
+- Aynı sapma, ölçüt maksimumunun yüzdesi olarak: ort 0.0%, medyan 0.0% (n=3; %95 GA 0.0–0.0)
+- Model toplam önerisi ile kesin not farkı (100 üzerinden): ort 1.0, medyan 1.0 (n=1; %95 GA nan–nan)
 
 **Soru kalitesi — iki değerlendirici** (`data/eval/degerlendirici_puanlari.csv`)
 
@@ -68,9 +58,9 @@ _veri yok (degerlendirici_puanlari.csv boş)_
 
 Sistemde taslağın üretilmesinden öğretmen kararına geçen süre (tamamlanma süresi değildir; yalnız ek gösterge):
 
-- soru: ort 0.013 dk, medyan 0.014 dk (n=12; %95 GA 0.011–0.015)
-- degerlendirme: ort 0.007 dk, medyan 0.006 dk (n=46; %95 GA 0.006–0.008)
-- rapor: ort 0.011 dk, medyan 0.012 dk (n=30; %95 GA 0.01–0.013)
+- soru: ort 3.0 dk, medyan 3.0 dk (n=1; %95 GA nan–nan)
+- degerlendirme: ort 3.0 dk, medyan 3.0 dk (n=1; %95 GA nan–nan)
+- rapor: ort 2.0 dk, medyan 2.0 dk (n=1; %95 GA nan–nan)
 
 ## RQ4 — Rol ve onay kontrolleri
 

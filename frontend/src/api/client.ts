@@ -183,6 +183,10 @@ export const api = {
   odevOlustur: (d: number, b: object) => post<Odev>(`/dersler/${d}/odevler`, b),
   teslimler: (o: number) => get<TeslimSatiri[]>(`/odevler/${o}/teslimler`),
   degerlendir: (t: number) => post<Taslak>(`/teslimler/${t}/degerlendirme-taslagi`),
+  topluDegerlendir: (o: number) =>
+    post<{ uretilen_sayisi: number; atlanan_sayisi: number; taslak_idleri: number[] }>(
+      `/odevler/${o}/toplu-degerlendirme-taslagi`,
+    ),
   kesinlestir: (t: number, b: object) => post(`/teslimler/${t}/kesinlestir`, b),
   ogrenciler: (d: number) => get<OgrenciSatiri[]>(`/dersler/${d}/ogrenciler`),
   ogrenciEkle: (d: number, takma_kimlik: string) =>

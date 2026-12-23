@@ -143,3 +143,10 @@ def test_ogretmen_ozet_uc_noktasi(client):
     veri = r.json()
     assert veri["ders_sayisi"] == 2 and veri["ogrenci_sayisi"] == 30
     assert client.get("/ozet", headers=h(OGRENCI1)).status_code == 403
+
+
+def test_json_coz_dusunme_bloklarini_temizler():
+    from app.llm.base import json_coz
+
+    ham = '<think>Özet verisi {"ortalama": 75} inceleniyor...</think>\n{"veli_metni": "Sayın veli, ..."}'
+    assert json_coz(ham) == {"veli_metni": "Sayın veli, ..."}
